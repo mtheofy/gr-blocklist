@@ -1,0 +1,49 @@
+name: Technical problem with a list
+description: A file does not load, fails validation, is broken or missing, or is out of step with the official catalogue.
+title: "[list problem] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. This form is **only for technical problems with the published files**.
+        Requests to add or remove a domain are not accepted here: the list mirrors the National Cybersecurity
+        Authority's catalogue, so please contact the Authority at https://cyber.gov.gr/ instead.
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file?
+      options:
+        - adblock/gr-blocklist.txt
+        - dnsmasq/gr-blocklist.conf
+        - rpz/gr-blocklist.rpz
+        - rpz/gr-blocklist-wildcard.rpz
+        - wildcard/gr-blocklist-wildcard.txt
+        - domains/gr-blocklist.txt
+        - A release download
+        - All of them / not sure
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL you downloaded it from
+      placeholder: https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/adblock/gr-blocklist.txt
+  - type: input
+    id: software
+    attributes:
+      label: DNS software and version
+      placeholder: AdGuard Home v0.107, Pi-hole v6, BIND 9.18, Unbound 1.19, ...
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong?
+      description: What you did, what you expected, and what happened instead. Paste any error message.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version line from the file header
+      description: The `Version:` line near the top of the file, if you can see it.
+      placeholder: "Version: 0.1.0"
