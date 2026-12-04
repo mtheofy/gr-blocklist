@@ -257,7 +257,6 @@ Security problems with the published files are reported privately: see [SECURITY
 | Release version | 0.1.0 |
 | Domains listed | 336 |
 | Root domains (wildcard list) | 329 |
-| Entries from the National Cybersecurity Authority catalogue | 336 |
 | Entries under `.gr` | 11 |
 | Distinct top-level domains | 53 |
 
