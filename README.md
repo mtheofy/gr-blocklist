@@ -344,7 +344,7 @@ Security problems with the published files are reported privately: see [SECURITY
 
 | Metric | Value |
 | --- | ---: |
-| Release version | 0.1.1 |
+| Release version | 0.2.0 |
 | Domains listed | 335 |
 | Root domains (wildcard list) | 328 |
 | IPv4 addresses (IP lists) | 11 |
