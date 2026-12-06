@@ -96,7 +96,7 @@ If you believe a domain is wrongly listed, or a malicious domain is missing, con
 
 | Metric | Value |
 | --- | ---: |
-| Release version | 0.2.0 |
+| Release version | 0.2.1 |
 | Domains listed | 335 |
 | Root domains (wildcard list) | 328 |
 | IPv4 addresses (IP lists) | 11 |
