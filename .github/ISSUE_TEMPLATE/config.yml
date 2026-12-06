@@ -1,8 +1,12 @@
 blank_issues_enabled: false
 contact_links:
-  - name: A domain is wrongly listed, or a malicious domain is missing
+  - name: Λάθος ή ελλιπής καταχώριση domain / A domain is wrongly listed, or a malicious domain is missing
     url: https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/
-    about: This list only mirrors the National Cybersecurity Authority's catalogue. Please contact the Authority; its changes reach this list at the next update.
-  - name: Report a security problem with the published files
+    about: >-
+      Η λίστα απλώς αντιγράφει τον κατάλογο της Εθνικής Αρχής Κυβερνοασφάλειας· επικοινωνήστε με την Αρχή. /
+      This list only mirrors the National Cybersecurity Authority's catalogue; please contact the Authority.
+  - name: Πρόβλημα ασφάλειας στα αρχεία / Report a security problem with the published files
     url: https://github.com/mtheofy/gr-blocklist/security/advisories/new
-    about: Please report these privately, not in a public issue. See SECURITY.md.
+    about: >-
+      Αναφέρετέ το ιδιωτικά, όχι σε δημόσιο issue. / Please report these privately, not in a public issue.
+      See SECURITY.md.

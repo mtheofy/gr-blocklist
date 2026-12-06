@@ -1,20 +1,21 @@
 # Unbound (RPZ)
 
-[Back to the README](../README.md)
+[Πίσω στο README](../README.md) · [English](unbound.en.md)
 
-Needs Unbound 1.10 or newer. Commands are for Debian-based systems, run as root.
+Απαιτείται Unbound 1.10 ή νεότερο. Οι εντολές είναι για συστήματα βασισμένα σε Debian και εκτελούνται ως root.
 
-## Install
+## Εγκατάσταση
 
 ```bash
 mkdir -p /etc/unbound/rpz
 curl -fsSL -o /etc/unbound/rpz/gr-blocklist.rpz https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist-wildcard.rpz
 ```
 
-`gr-blocklist-wildcard.rpz` also blocks subdomains; `gr-blocklist.rpz` blocks only the exact names listed.
+Το `gr-blocklist-wildcard.rpz` αποκλείει και τα subdomains· το `gr-blocklist.rpz` αποκλείει μόνο τα ακριβή ονόματα
+της λίστας.
 
-Create `/etc/unbound/unbound.conf.d/gr-blocklist.conf`. RPZ needs the `respip` module: if your configuration
-already sets `module-config`, add `respip` in front of `validator` there instead.
+Δημιουργήστε το `/etc/unbound/unbound.conf.d/gr-blocklist.conf`. Το RPZ χρειάζεται το module `respip`: αν οι
+ρυθμίσεις σας ορίζουν ήδη `module-config`, προσθέστε εκεί το `respip` μπροστά από το `validator`.
 
 ```text
 server:
@@ -27,17 +28,17 @@ rpz:
     rpz-log-name: "gr-blocklist"
 ```
 
-Then `unbound-checkconf && systemctl restart unbound`.
+Στη συνέχεια `unbound-checkconf && systemctl restart unbound`.
 
-### Optional: IP list
+### Προαιρετικά: λίστα IP
 
-See [IP addresses](../README.md#ip-addresses) first.
+Διαβάστε πρώτα την ενότητα [Διευθύνσεις IP](../README.md#διευθύνσεις-ip).
 
 ```bash
 curl -fsSL -o /etc/unbound/rpz/gr-blocklist-ips.rpz https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist-ips.rpz
 ```
 
-Add to the same configuration file:
+Προσθέστε στο ίδιο αρχείο ρυθμίσεων:
 
 ```text
 rpz:
@@ -47,9 +48,9 @@ rpz:
     rpz-log-name: "gr-blocklist-ips"
 ```
 
-## Daily updates
+## Ημερήσια ανανέωση
 
-Save as `/usr/local/sbin/update-gr-blocklist` and `chmod +x` it. Remove the IP line if you do not use the IP list.
+Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist` και δώστε του `chmod +x`. Αφαιρέστε τη γραμμή IP αν δεν χρησιμοποιείτε τη λίστα IP.
 
 ```bash
 #!/usr/bin/env bash
@@ -79,7 +80,7 @@ if ((changed)); then
 fi
 ```
 
-Run it every day, for example at 05:30, from `/etc/cron.d/gr-blocklist`:
+Εκτελέστε το κάθε μέρα, για παράδειγμα στις 05:30, από το `/etc/cron.d/gr-blocklist`:
 
 ```text
 30 5 * * * root /usr/local/sbin/update-gr-blocklist

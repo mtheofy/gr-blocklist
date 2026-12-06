@@ -1,11 +1,11 @@
 # Pi-hole
 
-[Back to the README](../README.md)
+[Πίσω στο README](../README.md) · [English](pi-hole.en.md)
 
-Pi-hole's resolver (FTL) is built on dnsmasq, so it reads the dnsmasq files. These steps have been tested with
-dnsmasq, not with Pi-hole itself; settings differ between Pi-hole versions.
+Ο DNS server του Pi-hole (FTL) βασίζεται στο dnsmasq, οπότε διαβάζει τα αρχεία dnsmasq. Τα βήματα έχουν
+δοκιμαστεί με το dnsmasq, όχι με το ίδιο το Pi-hole· οι ρυθμίσεις διαφέρουν ανάμεσα στις εκδόσεις του Pi-hole.
 
-## Install
+## Εγκατάσταση
 
 ```bash
 # Pi-hole v6 only: allow /etc/dnsmasq.d/ files (v5 already does).
@@ -15,16 +15,16 @@ curl -fsSL -o /etc/dnsmasq.d/99-gr-blocklist.conf https://raw.githubusercontent.
 pihole reloaddns
 ```
 
-Optional [IP list](../README.md#ip-addresses):
+Προαιρετικά, η [λίστα IP](../README.md#διευθύνσεις-ip):
 
 ```bash
 curl -fsSL -o /etc/dnsmasq.d/99-gr-blocklist-ips.conf https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf
 pihole reloaddns
 ```
 
-## Daily updates
+## Ημερήσια ανανέωση
 
-Save as `/usr/local/sbin/update-gr-blocklist` and `chmod +x` it. Remove the IP line if you do not use the IP list.
+Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist` και δώστε του `chmod +x`. Αφαιρέστε τη γραμμή IP αν δεν χρησιμοποιείτε τη λίστα IP.
 
 ```bash
 #!/usr/bin/env bash
@@ -51,7 +51,7 @@ if ((changed)); then
 fi
 ```
 
-Run it every day, for example at 05:30, from `/etc/cron.d/gr-blocklist`:
+Εκτελέστε το κάθε μέρα, για παράδειγμα στις 05:30, από το `/etc/cron.d/gr-blocklist`:
 
 ```text
 30 5 * * * root /usr/local/sbin/update-gr-blocklist

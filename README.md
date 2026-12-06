@@ -1,108 +1,113 @@
 # GR Blocklist
 
+**[English version](README.en.md)**
+
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/mtheofy/gr-blocklist?display_name=tag)](https://github.com/mtheofy/gr-blocklist/releases/latest)
 [![Last commit](https://img.shields.io/github/last-commit/mtheofy/gr-blocklist)](https://github.com/mtheofy/gr-blocklist/commits/main)
 
-The Hellenic National Cybersecurity Authority's [catalogue of malicious websites](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/) (phishing, scam and malware
-sites aimed at Greek users), in formats that DNS filters and firewalls can load. For defensive use only.
+Ο [Εθνικός Κατάλογος Αποκλεισμού Κακόβουλων Ιστότοπων](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/) της Εθνικής Αρχής Κυβερνοασφάλειας (ιστότοποι
+phishing, απάτης και malware που στοχεύουν Έλληνες χρήστες), σε μορφές που διαβάζουν τα φίλτρα DNS και τα
+firewalls. Μόνο για αμυντική χρήση.
 
-- [Source](#source)
-- [Formats](#formats)
-- [Installation](#installation)
-- [IP addresses](#ip-addresses)
-- [Usage examples](#usage-examples)
-- [Reporting problems](#reporting-problems)
-- [Statistics](#statistics)
-- [FAQ](#faq)
-- [License](#license) and [Disclaimer](#disclaimer)
+- [Πηγή](#πηγή)
+- [Μορφές](#μορφές)
+- [Εγκατάσταση](#εγκατάσταση)
+- [Διευθύνσεις IP](#διευθύνσεις-ip)
+- [Παραδείγματα χρήσης](#παραδείγματα-χρήσης)
+- [Αναφορά προβλημάτων](#αναφορά-προβλημάτων)
+- [Στατιστικά](#στατιστικά)
+- [Συχνές ερωτήσεις](#συχνές-ερωτήσεις)
+- [Άδεια](#άδεια) και [Αποποίηση ευθύνης](#αποποίηση-ευθύνης)
 
-## Source
+## Πηγή
 
-**[Hellenic National Cybersecurity Authority, National Catalogue of Malicious Websites](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/)**
-(Εθνικός Κατάλογος Αποκλεισμού Κακόβουλων Ιστότοπων)
+**[Εθνική Αρχή Κυβερνοασφάλειας, Εθνικός Κατάλογος Αποκλεισμού Κακόβουλων Ιστότοπων](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/)**
 
-- A mirror of the catalogue's active entries: what the Authority adds or revokes is added or removed here.
-  Nothing is added from other sources and nothing is removed on request.
-- Left out for safety: malformed entries, public suffixes (`gr`, `com.gr`), Greek public-sector domains, and
-  private, reserved or public DNS resolver addresses.
-- Not affiliated with the Authority. Its page is the authoritative record.
+- Πιστό αντίγραφο των ενεργών εγγραφών του καταλόγου: ό,τι προσθέτει ή ανακαλεί η Αρχή, προστίθεται ή αφαιρείται
+  και εδώ. Δεν προστίθεται τίποτα από άλλες πηγές και δεν αφαιρείται τίποτα κατόπιν αιτήματος.
+- Παραλείπονται για λόγους ασφάλειας: λανθασμένες εγγραφές, public suffixes (`gr`, `com.gr`), domains του ελληνικού
+  δημόσιου τομέα (π.χ. gov.gr), καθώς και ιδιωτικές και δεσμευμένες διευθύνσεις IP και διευθύνσεις δημόσιων DNS
+  resolvers (π.χ. Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9, OpenDNS 208.67.222.222).
+- Δεν συνδέεται με την Αρχή. Η σελίδα της Αρχής Κυβερνοασφάλειας είναι η επίσημη πηγή του καταλόγου.
 
-## Formats
+## Μορφές
 
-| Format | For | File | Blocks |
+| Μορφή | Για | Αρχείο | Αποκλείει |
 | --- | --- | --- | --- |
-| AdBlock | AdGuard Home, AdGuard DNS, uBlock Origin | [`adblock/gr-blocklist.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/adblock/gr-blocklist.txt) | the domain and its subdomains |
-| dnsmasq | dnsmasq, Pi-hole | [`dnsmasq/gr-blocklist.conf`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist.conf) | the domain and its subdomains |
-| RPZ, wildcard | BIND, Unbound, Knot Resolver, PowerDNS Recursor | [`rpz/gr-blocklist-wildcard.rpz`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist-wildcard.rpz) | the domain and its subdomains |
-| RPZ, exact | the same resolvers | [`rpz/gr-blocklist.rpz`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist.rpz) | exactly the listed names |
-| Root domains | pfBlockerNG and other filters that block subdomains | [`wildcard/gr-blocklist-wildcard.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/wildcard/gr-blocklist-wildcard.txt) | root domains only, no `*.` prefix |
-| Plain list | anything else | [`domains/gr-blocklist.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/domains/gr-blocklist.txt) | one domain per line |
-| IP, RPZ | BIND, Unbound, PowerDNS Recursor | [`rpz/gr-blocklist-ips.rpz`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist-ips.rpz) | names that resolve to a listed IP |
-| IP, dnsmasq | dnsmasq, Pi-hole | [`dnsmasq/gr-blocklist-ips.conf`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf) | names that resolve to a listed IP |
-| IP, plain | firewalls | [`ips/gr-blocklist-ips.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/ips/gr-blocklist-ips.txt) | one IPv4 address per line |
+| AdBlock | AdGuard Home, AdGuard DNS, uBlock Origin | [`adblock/gr-blocklist.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/adblock/gr-blocklist.txt) | το domain και τα subdomains του |
+| dnsmasq | dnsmasq, Pi-hole | [`dnsmasq/gr-blocklist.conf`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist.conf) | το domain και τα subdomains του |
+| RPZ, wildcard | BIND, Unbound, Knot Resolver, PowerDNS Recursor | [`rpz/gr-blocklist-wildcard.rpz`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist-wildcard.rpz) | το domain και τα subdomains του |
+| RPZ, ακριβής | τους ίδιους DNS servers | [`rpz/gr-blocklist.rpz`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist.rpz) | ακριβώς τα ονόματα της λίστας |
+| Root domains | pfBlockerNG και άλλα φίλτρα που αποκλείουν subdomains | [`wildcard/gr-blocklist-wildcard.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/wildcard/gr-blocklist-wildcard.txt) | μόνο root domains, χωρίς πρόθεμα `*.` |
+| Απλή λίστα | οτιδήποτε άλλο | [`domains/gr-blocklist.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/domains/gr-blocklist.txt) | ένα domain ανά γραμμή |
+| IP, RPZ | BIND, Unbound, PowerDNS Recursor | [`rpz/gr-blocklist-ips.rpz`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist-ips.rpz) | ονόματα που κάνουν resolve σε διεύθυνση IP της λίστας |
+| IP, dnsmasq | dnsmasq, Pi-hole | [`dnsmasq/gr-blocklist-ips.conf`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf) | ονόματα που κάνουν resolve σε διεύθυνση IP της λίστας |
+| IP, απλή | firewalls | [`ips/gr-blocklist-ips.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/ips/gr-blocklist-ips.txt) | μία διεύθυνση IPv4 ανά γραμμή |
 
-Each file's header shows the version, the number of entries and a fingerprint of the data. The links above always
-serve the latest list. Fixed versions with SHA-256 checksums are on the
-[Releases](https://github.com/mtheofy/gr-blocklist/releases) page.
+Το header κάθε αρχείου δείχνει την έκδοση, το πλήθος των εγγραφών και ένα fingerprint των δεδομένων. Οι παραπάνω
+σύνδεσμοι δίνουν πάντα την τελευταία λίστα. Σταθερές εκδόσεις με SHA-256 checksums υπάρχουν στη σελίδα
+[Releases](https://github.com/mtheofy/gr-blocklist/releases).
 
-## Installation
+## Εγκατάσταση
 
-Each page covers installation and a daily update job:
+Κάθε σελίδα περιγράφει την εγκατάσταση και ένα παράδειγμα ημερήσιας ανανέωσης:
 
 - [AdGuard Home](install/adguard-home.md)
 - [dnsmasq](install/dnsmasq.md)
 - [Pi-hole](install/pi-hole.md)
 - [BIND 9 (RPZ)](install/bind.md)
 - [Unbound (RPZ)](install/unbound.md)
-- [pfBlockerNG and other wildcard filters](install/wildcard-filters.md)
-- [Firewalls: nftables, pfSense, OPNsense (IP list)](install/firewall.md)
+- [pfBlockerNG και άλλα φίλτρα wildcard](install/wildcard-filters.md)
+- [Firewalls: nftables, pfSense, OPNsense (λίστα IP)](install/firewall.md)
 
-## IP addresses
+## Διευθύνσεις IP
 
-The catalogue's IPv4 addresses are in separate files, so using them is a choice:
+Οι διευθύνσεις IPv4 του καταλόγου βρίσκονται σε ξεχωριστά αρχεία. Η χρήση τους είναι κατ' επιλογήν:
 
-- A DNS filter blocks only names that **resolve** to a listed address. Links that use the bare address need a
-  firewall.
-- One address can host many unrelated sites. Blocking it blocks all of them.
-- There is no IP file for AdGuard Home.
+- Ένα φίλτρο DNS αποκλείει μόνο ονόματα που **κάνουν resolve** σε διεύθυνση της λίστας. Για συνδέσμους που
+  χρησιμοποιούν απευθείας τη διεύθυνση χρειάζεται firewall.
+- Μία διεύθυνση μπορεί να φιλοξενεί πολλούς άσχετους ιστότοπους (shared hosting). Ο αποκλεισμός της τους αποκλείει
+  όλους.
+- Δεν υπάρχει αρχείο IP για το AdGuard Home.
 
-## Usage examples
+## Παραδείγματα χρήσης
 
 ```bash
-# Is a domain in the list?
+# Είναι ένα domain στη λίστα;
 curl -fsSL https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/domains/gr-blocklist.txt | grep -Fx 'example.com'
 
-# After installing, a listed domain should not resolve (dnsmasq: 0.0.0.0, RPZ: NXDOMAIN).
+# Μετά την εγκατάσταση, ένα domain της λίστας δεν πρέπει να κάνει resolve (dnsmasq: 0.0.0.0, RPZ: NXDOMAIN).
 dig +short example.com @127.0.0.1
 ```
 
-## Reporting problems
+## Αναφορά προβλημάτων
 
-[Open an issue](../../issues/new/choose) only for a **technical problem with the files**: a file that does not load
-or fails `named-checkzone` or `dnsmasq --test`, an empty or truncated file, a broken URL, or a list out of step with
-the catalogue.
+[Ανοίξτε ένα issue](../../issues/new/choose) μόνο για **τεχνικό πρόβλημα με τα αρχεία**: αρχείο που δεν φορτώνεται ή
+αποτυγχάνει στο `named-checkzone` ή στο `dnsmasq --test`, κενό ή κομμένο αρχείο, URL που δεν λειτουργεί, ή λίστα που
+δεν συμφωνεί με τον κατάλογο.
 
-**Requests to add or remove a domain are not accepted here**, because the list only mirrors the official catalogue.
-If you believe a domain is wrongly listed, or a malicious domain is missing, contact the
-[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). Its changes reach this list at the next update, usually within 24 hours.
+**Αιτήματα για προσθήκη ή αφαίρεση domain δεν γίνονται δεκτά εδώ**, επειδή η λίστα απλώς αντιγράφει τον επίσημο
+κατάλογο. Αν πιστεύετε ότι ένα domain έχει καταχωριστεί λανθασμένα ή ότι λείπει ένα κακόβουλο domain, επικοινωνήστε
+με την [Εθνική Αρχή Κυβερνοασφάλειας](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). Οι αλλαγές της φτάνουν σε αυτή τη λίστα με την επόμενη ενημέρωση,
+συνήθως μέσα σε 24 ώρες.
 
-## Statistics
+## Στατιστικά
 
 <!-- STATS:START -->
 
-| Metric | Value |
+| Μέτρηση | Τιμή |
 | --- | ---: |
-| Release version | 0.2.0 |
-| Domains listed | 335 |
-| Root domains (wildcard list) | 328 |
-| IPv4 addresses (IP lists) | 11 |
-| Entries under `.gr` | 10 |
-| Distinct top-level domains | 53 |
+| Έκδοση | 0.2.0 |
+| Domains στη λίστα | 335 |
+| Root domains (λίστα wildcard) | 328 |
+| Διευθύνσεις IPv4 (λίστες IP) | 11 |
+| Εγγραφές κάτω από `.gr` | 10 |
+| Διαφορετικά top-level domains | 53 |
 
-Most common top-level domains:
+Συχνότερα top-level domains:
 
-| TLD | Entries |
+| TLD | Εγγραφές |
 | --- | ---: |
 | `.com` | 114 |
 | `.top` | 34 |
@@ -117,41 +122,41 @@ Most common top-level domains:
 
 <!-- STATS:END -->
 
-## FAQ
+## Συχνές ερωτήσεις
 
-**My domain or site is blocked. What can I do?**
-Requests to add or remove a domain are not accepted here, because the list only mirrors the official catalogue. If
-you believe a domain is wrongly listed, or a malicious domain is missing, contact the
-[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). To unblock a site on your own network straight away, add it to your
-filter's allowlist.
+**Το domain ή ο ιστότοπός μου είναι αποκλεισμένος. Τι μπορώ να κάνω;**
+Αιτήματα για προσθήκη ή αφαίρεση domain δεν γίνονται δεκτά εδώ, επειδή η λίστα απλώς αντιγράφει τον επίσημο κατάλογο.
+Αν πιστεύετε ότι ένα domain έχει καταχωριστεί λανθασμένα ή ότι λείπει ένα κακόβουλο domain, επικοινωνήστε με την
+[Εθνική Αρχή Κυβερνοασφάλειας](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). Για να επιτρέψετε άμεσα έναν ιστότοπο στο δικό σας δίκτυο, προσθέστε τον στην
+allowlist του φίλτρου σας.
 
-**Does a listed domain mean its owner committed a crime?**
-No. Listing is a technical security measure, not an accusation.
+**Σημαίνει η καταχώριση ενός domain ότι ο κάτοχός του διέπραξε έγκλημα;**
+Όχι. Η καταχώριση είναι τεχνικό μέτρο ασφάλειας, όχι κατηγορία.
 
-**Will this break normal websites?**
-It should not: public suffixes and Greek public-sector domains are never included. The IP lists can, because of
-shared hosting (see [IP addresses](#ip-addresses)).
+**Θα σταματήσουν να λειτουργούν κανονικοί ιστότοποι;**
+Δεν θα έπρεπε: public suffixes και domains του ελληνικού δημόσιου τομέα (π.χ. gov.gr) δεν περιλαμβάνονται ποτέ. Οι λίστες IP
+μπορεί να επηρεάσουν άλλους ιστότοπους λόγω shared hosting (δείτε [Διευθύνσεις IP](#διευθύνσεις-ip)).
 
-**Why do some listed domains no longer resolve?**
-Attack domains often go dark and come back. An entry stays as long as it is in the catalogue.
+**Γιατί κάποια domains της λίστας δεν κάνουν πια resolve;**
+Τα domains επιθέσεων συχνά σβήνουν και επανέρχονται. Μια εγγραφή μένει όσο υπάρχει στον κατάλογο.
 
-**Which format should I choose?**
-The one your software reads natively (see [Formats](#formats)).
+**Ποια μορφή να επιλέξω;**
+Αυτή που διαβάζει απευθείας το λογισμικό σας (δείτε [Μορφές](#μορφές)).
 
-**Are IDN (non-Latin) domains supported?**
-Yes, as punycode (`xn--...`).
+**Υποστηρίζονται IDN domains (με μη λατινικούς χαρακτήρες);**
+Ναι, σε μορφή punycode (`xn--...`).
 
-**Where is the code that builds the lists?**
-It is maintained privately; this repository holds the published lists only.
+**Πού είναι ο κώδικας που δημιουργεί τις λίστες;**
+Συντηρείται ιδιωτικά· αυτό το repository περιέχει μόνο τις δημοσιευμένες λίστες.
 
-## License
+## Άδεια
 
-[GNU General Public License v3.0](LICENSE).
+[GNU General Public License v3.0](LICENSE). Το κείμενο της άδειας είναι στα αγγλικά, που είναι η επίσημη γλώσσα του.
 
-## Disclaimer
+## Αποποίηση ευθύνης
 
-Provided **"as is", without warranty of any kind**. The list can contain mistakes and will never be complete; the
-maintainers are not liable for any damage, loss or blocked service resulting from its use. Test it before relying on
-it, and keep a way to allow legitimate domains. A listing is not a finding of guilt or an accusation against anyone.
-This project is independent and not affiliated with the Hellenic National Cybersecurity Authority or any government
-body.
+Παρέχεται **«ως έχει», χωρίς καμία εγγύηση**. Η λίστα μπορεί να περιέχει λάθη και δεν θα είναι ποτέ πλήρης· οι
+συντηρητές δεν ευθύνονται για οποιαδήποτε ζημία, απώλεια ή αποκλεισμό υπηρεσίας από τη χρήση της. Δοκιμάστε την πριν
+βασιστείτε σε αυτήν και κρατήστε έναν τρόπο να επιτρέπετε νόμιμα domains. Η καταχώριση δεν αποτελεί διαπίστωση ενοχής
+ούτε κατηγορία κατά οποιουδήποτε. Το έργο είναι ανεξάρτητο και δεν συνδέεται με την Εθνική Αρχή Κυβερνοασφάλειας ή
+οποιονδήποτε κρατικό φορέα.

@@ -1,10 +1,10 @@
 # BIND 9 (RPZ)
 
-[Back to the README](../README.md)
+[Πίσω στο README](../README.md) · [English](bind.en.md)
 
-Commands are for Debian-based systems, run as root.
+Οι εντολές είναι για συστήματα βασισμένα σε Debian και εκτελούνται ως root.
 
-## Install
+## Εγκατάσταση
 
 ```bash
 mkdir -p /etc/bind/rpz
@@ -12,15 +12,16 @@ curl -fsSL -o /etc/bind/rpz/gr-blocklist.rpz https://raw.githubusercontent.com/m
 named-checkzone rpz.gr-blocklist /etc/bind/rpz/gr-blocklist.rpz
 ```
 
-`gr-blocklist-wildcard.rpz` also blocks subdomains; `gr-blocklist.rpz` blocks only the exact names listed.
+Το `gr-blocklist-wildcard.rpz` αποκλείει και τα subdomains· το `gr-blocklist.rpz` αποκλείει μόνο τα ακριβή ονόματα
+της λίστας.
 
-In `named.conf.options`, inside `options { ... };`:
+Στο `named.conf.options`, μέσα στο `options { ... };`:
 
 ```text
 response-policy { zone "rpz.gr-blocklist"; };
 ```
 
-In `named.conf.local`:
+Στο `named.conf.local`:
 
 ```text
 zone "rpz.gr-blocklist" {
@@ -30,18 +31,18 @@ zone "rpz.gr-blocklist" {
 };
 ```
 
-Then `named-checkconf && rndc reconfig`.
+Στη συνέχεια `named-checkconf && rndc reconfig`.
 
-### Optional: IP list
+### Προαιρετικά: λίστα IP
 
-See [IP addresses](../README.md#ip-addresses) first.
+Διαβάστε πρώτα την ενότητα [Διευθύνσεις IP](../README.md#διευθύνσεις-ip).
 
 ```bash
 curl -fsSL -o /etc/bind/rpz/gr-blocklist-ips.rpz https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/rpz/gr-blocklist-ips.rpz
 named-checkzone rpz-ip.gr-blocklist /etc/bind/rpz/gr-blocklist-ips.rpz
 ```
 
-Add the zone to `response-policy` and `named.conf.local`:
+Προσθέστε τη zone στο `response-policy` και στο `named.conf.local`:
 
 ```text
 response-policy { zone "rpz.gr-blocklist"; zone "rpz-ip.gr-blocklist"; };
@@ -53,9 +54,9 @@ zone "rpz-ip.gr-blocklist" {
 };
 ```
 
-## Daily updates
+## Ημερήσια ανανέωση
 
-Save as `/usr/local/sbin/update-gr-blocklist` and `chmod +x` it. Remove the IP line if you do not use the IP list.
+Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist` και δώστε του `chmod +x`. Αφαιρέστε τη γραμμή IP αν δεν χρησιμοποιείτε τη λίστα IP.
 
 ```bash
 #!/usr/bin/env bash
@@ -80,7 +81,7 @@ fetch rpz/gr-blocklist-wildcard.rpz /etc/bind/rpz/gr-blocklist.rpz rpz.gr-blockl
 fetch rpz/gr-blocklist-ips.rpz /etc/bind/rpz/gr-blocklist-ips.rpz rpz-ip.gr-blocklist
 ```
 
-Run it every day, for example at 05:30, from `/etc/cron.d/gr-blocklist`:
+Εκτελέστε το κάθε μέρα, για παράδειγμα στις 05:30, από το `/etc/cron.d/gr-blocklist`:
 
 ```text
 30 5 * * * root /usr/local/sbin/update-gr-blocklist

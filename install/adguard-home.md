@@ -1,20 +1,20 @@
 # AdGuard Home
 
-[Back to the README](../README.md)
+[Πίσω στο README](../README.md) · [English](adguard-home.en.md)
 
-## Install
+## Εγκατάσταση
 
-1. Open **Filters → DNS blocklists → Add blocklist → Add a custom list**.
-2. Name: `GR Blocklist`
+1. Ανοίξτε **Filters → DNS blocklists → Add blocklist → Add a custom list**.
+2. Όνομα: `GR Blocklist`
 3. URL: `https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/adblock/gr-blocklist.txt`
 4. **Save**.
 
-## Daily updates
+## Ημερήσια ανανέωση
 
-AdGuard Home downloads the list again by itself. In **Settings → General settings**, set **Filters update interval**
-to **Every 24 hours**.
+Το AdGuard Home κατεβάζει ξανά τη λίστα μόνο του. Στο **Settings → General settings**, ορίστε το **Filters update
+interval** σε **Every 24 hours**.
 
-## IP addresses
+## Διευθύνσεις IP
 
-There is no IP file for AdGuard Home, because its handling of address rules has not been verified. Use the
-[firewall list](firewall.md) instead.
+Δεν υπάρχει αρχείο IP για το AdGuard Home, επειδή δεν έχει επαληθευτεί πώς χειρίζεται κανόνες διευθύνσεων.
+Χρησιμοποιήστε αντί γι' αυτό τη [λίστα για firewalls](firewall.md).

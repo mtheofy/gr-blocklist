@@ -1,17 +1,19 @@
-# Firewalls (IP list)
+# Firewalls (λίστα IP)
 
-[Back to the README](../README.md)
+[Πίσω στο README](../README.md) · [English](firewall.en.md)
 
 `https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/ips/gr-blocklist-ips.txt`
 
-One IPv4 address per line, `#` comments. Unlike the DNS lists, a firewall also stops connections to the bare
-address. Read [IP addresses](../README.md#ip-addresses) first: blocking an address blocks every site hosted on it.
+Μία διεύθυνση IPv4 ανά γραμμή, με σχόλια `#`. Σε αντίθεση με τις λίστες DNS, ένα firewall σταματά και τις
+συνδέσεις απευθείας στη διεύθυνση. Διαβάστε πρώτα την ενότητα [Διευθύνσεις IP](../README.md#διευθύνσεις-ip): ο αποκλεισμός μιας διεύθυνσης
+αποκλείει κάθε ιστότοπο που φιλοξενείται σε αυτήν.
 
 ## nftables
 
-Save as `/usr/local/sbin/update-gr-blocklist-ips` and `chmod +x` it. Each run downloads the list and replaces the
-`inet grbl` table in one step, so it both installs and updates. It drops traffic from this host and traffic it
-forwards (routers) to the listed addresses.
+Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist-ips` και δώστε του `chmod +x`. Κάθε εκτέλεση κατεβάζει τη
+λίστα και αντικαθιστά το table `inet grbl` σε ένα βήμα, οπότε κάνει και την εγκατάσταση και την ανανέωση.
+Κάνει drop την κίνηση από αυτόν τον host, καθώς και την κίνηση που κάνει forward (routers), προς τις διευθύνσεις της
+λίστας.
 
 ```bash
 #!/usr/bin/env bash
@@ -43,16 +45,16 @@ NFT
 echo "gr-blocklist: $(grep -cvE '^\s*(#|$)' "${tmp}" || true) addresses loaded"
 ```
 
-Run it at boot and every day, from `/etc/cron.d/gr-blocklist-ips`:
+Εκτελέστε το κατά την εκκίνηση και κάθε μέρα, από το `/etc/cron.d/gr-blocklist-ips`:
 
 ```text
 @reboot   root sleep 60 && /usr/local/sbin/update-gr-blocklist-ips
 30 5 * * * root /usr/local/sbin/update-gr-blocklist-ips
 ```
 
-Check it: `nft list set inet grbl bad`.
+Έλεγχος: `nft list set inet grbl bad`.
 
-## pfSense and OPNsense
+## pfSense και OPNsense
 
-1. **Firewall → Aliases → Add**, type **URL Table (IPs)**, URL as above, **Refresh frequency** `1` day.
-2. Add a firewall rule on the LAN interface that blocks traffic **to** that alias.
+1. **Firewall → Aliases → Add**, τύπος **URL Table (IPs)**, το παραπάνω URL, **Refresh frequency** `1` ημέρα.
+2. Προσθέστε έναν κανόνα στο LAN interface που αποκλείει την κίνηση **προς** αυτό το alias.
