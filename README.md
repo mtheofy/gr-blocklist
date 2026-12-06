@@ -254,10 +254,10 @@ Security problems with the published files are reported privately: see [SECURITY
 
 | Metric | Value |
 | --- | ---: |
-| Release version | 0.1.0 |
-| Domains listed | 336 |
-| Root domains (wildcard list) | 329 |
-| Entries under `.gr` | 11 |
+| Release version | 0.1.1 |
+| Domains listed | 335 |
+| Root domains (wildcard list) | 328 |
+| Entries under `.gr` | 10 |
 | Distinct top-level domains | 53 |
 
 Most common top-level domains:
@@ -270,7 +270,7 @@ Most common top-level domains:
 | `.lol` | 23 |
 | `.shop` | 18 |
 | `.cc` | 12 |
-| `.gr` | 11 |
+| `.gr` | 10 |
 | `.net` | 8 |
 | `.br` | 7 |
 | `.org` | 7 |

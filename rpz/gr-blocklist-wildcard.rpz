@@ -2,15 +2,15 @@
 ; Description: Greek phishing, scam and malware domains from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
-; Version: 0.1.0
-; Entries: 329
-; Source-fingerprint: e10f6b8864816df3
+; Version: 0.1.1
+; Entries: 328
+; Source-fingerprint: 8934fc4f5692a7e2
 ; Listing a domain is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1796400795 ; serial
+    1796555028 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -571,8 +571,6 @@ stanley-greece.com CNAME .
 *.stanley-greece.com CNAME .
 statist.site CNAME .
 *.statist.site CNAME .
-stem-toys.gr CNAME .
-*.stem-toys.gr CNAME .
 store.ypes.net CNAME .
 *.store.ypes.net CNAME .
 tangov.lol CNAME .

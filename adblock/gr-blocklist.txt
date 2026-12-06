@@ -3,9 +3,9 @@
 ! Description: Greek phishing, scam and malware domains from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
 ! Homepage: https://github.com/mtheofy/gr-blocklist
 ! License: GPL-3.0-only
-! Version: 0.1.0
-! Entries: 336
-! Source-fingerprint: e10f6b8864816df3
+! Version: 0.1.1
+! Entries: 335
+! Source-fingerprint: 8934fc4f5692a7e2
 ! Listing a domain is not an accusation of criminal behaviour. Defensive use only.
 ! Expires: 1 day
 !
@@ -292,7 +292,6 @@
 ||sqlserver-sqlite.com^
 ||stanley-greece.com^
 ||statist.site^
-||stem-toys.gr^
 ||store.ypes.net^
 ||tangov.lol^
 ||teagov.homes^
