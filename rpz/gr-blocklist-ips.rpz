@@ -1,0 +1,32 @@
+; Title: GR Blocklist (RPZ, response IP addresses)
+; Description: Greek phishing, scam and malware sites from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
+; Homepage: https://github.com/mtheofy/gr-blocklist
+; License: GPL-3.0-only
+; Version: 0.1.1
+; Entries: 11
+; Source-fingerprint: c2aa8fdfd2f6196f
+; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
+; Action: any answer containing a listed IPv4 address is replaced with NXDOMAIN
+; (CNAME .), whatever name was asked for. Blocking an address also blocks any
+; other site hosted on it.
+;
+$TTL 60
+@ IN SOA localhost. root.localhost. (
+    1796556250 ; serial
+    3600 ; refresh
+    600 ; retry
+    86400 ; expire
+    60 ) ; negative-caching TTL
+@ IN NS localhost.
+
+32.41.31.74.45.rpz-ip CNAME .
+32.223.126.153.45.rpz-ip CNAME .
+32.170.92.20.65.rpz-ip CNAME .
+32.230.42.5.72.rpz-ip CNAME .
+32.50.234.46.89.rpz-ip CNAME .
+32.118.172.46.94.rpz-ip CNAME .
+32.28.151.128.118.rpz-ip CNAME .
+32.187.46.113.148.rpz-ip CNAME .
+32.111.22.236.151.rpz-ip CNAME .
+32.20.47.121.192.rpz-ip CNAME .
+32.166.237.60.217.rpz-ip CNAME .

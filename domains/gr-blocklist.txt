@@ -1,11 +1,11 @@
 # Title: GR Blocklist (plain domain list)
-# Description: Greek phishing, scam and malware domains from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
+# Description: Greek phishing, scam and malware sites from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
 # Homepage: https://github.com/mtheofy/gr-blocklist
 # License: GPL-3.0-only
 # Version: 0.1.1
 # Entries: 335
 # Source-fingerprint: 8934fc4f5692a7e2
-# Listing a domain is not an accusation of criminal behaviour. Defensive use only.
+# Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 #
 002myaade-port6373.xyz
 11gov.top

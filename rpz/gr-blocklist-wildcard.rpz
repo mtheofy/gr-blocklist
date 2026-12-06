@@ -1,16 +1,16 @@
 ; Title: GR Blocklist (RPZ, root domains plus wildcard)
-; Description: Greek phishing, scam and malware domains from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
+; Description: Greek phishing, scam and malware sites from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.1.1
 ; Entries: 328
 ; Source-fingerprint: 8934fc4f5692a7e2
-; Listing a domain is not an accusation of criminal behaviour. Defensive use only.
+; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1796555028 ; serial
+    1796556250 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire

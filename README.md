@@ -6,7 +6,8 @@
 
 The Hellenic National Cybersecurity Authority's catalogue of malicious websites (phishing, scam and malware domains
 aimed at Greek users), republished in the formats that DNS filters understand: AdBlock, dnsmasq, RPZ, root-domain and
-plain lists.
+plain lists. The IP addresses in the catalogue are published as separate lists (RPZ, dnsmasq and a plain list for
+firewalls).
 
 It is meant **only for defensive purposes**: DNS filtering, threat intelligence, home and enterprise network
 protection, and security research.
@@ -15,6 +16,7 @@ protection, and security research.
 - [Source](#source)
 - [Formats and download URLs](#formats-and-download-urls)
 - [Installation examples](#installation-examples)
+- [Blocking the catalogue's IP addresses](#blocking-the-catalogues-ip-addresses)
 - [Usage examples](#usage-examples)
 - [Updates](#updates)
 - [Reporting problems](#reporting-problems)
@@ -41,8 +43,12 @@ The list is a replica of one source only:
 
 - Entries the Authority adds are added here; entries it withdraws are removed here.
 - No domains are added from any other source, and none are removed on request.
-- The only filtering is a safety check: entries that are malformed, or that would block a public suffix (such as
-  `gr` or `com.gr`) or a Greek public-sector domain, are left out.
+- Only entries the catalogue marks as active are included; revoked entries are left out.
+- Domains and IP addresses are published in separate files: the domain lists contain domains only, and the
+  [IP lists](#blocking-the-catalogues-ip-addresses) contain the catalogue's IPv4 addresses only.
+- The only filtering is a safety check: entries that are malformed, that would block a public suffix (such as
+  `gr` or `com.gr`) or a Greek public-sector domain, or that are private, reserved or well-known public DNS resolver
+  addresses, are left out.
 
 This project is **not affiliated with, endorsed by or operated by** the Hellenic National Cybersecurity Authority or
 any other public body, and it does not speak for them. The Authority's page remains the authoritative record of the
@@ -58,8 +64,12 @@ catalogue.
 | RPZ, wildcard | The same resolvers | [`rpz/gr-blocklist-wildcard.rpz`](rpz/gr-blocklist-wildcard.rpz) | Root domains, each with `*.root` as well, so subdomains are covered. |
 | Wildcard domains | pfBlockerNG, NextDNS denylists, and other filters that block subdomains of a listed name | [`wildcard/gr-blocklist-wildcard.txt`](wildcard/gr-blocklist-wildcard.txt) | Only root domains. If `example.com` and `login.example.com` are both listed, only `example.com` is kept. No `*.` prefixes. |
 | Plain list | Anything else | [`domains/gr-blocklist.txt`](domains/gr-blocklist.txt) | One domain per line, exactly as in the catalogue. |
+| IP addresses, RPZ | BIND, Unbound, PowerDNS Recursor | [`rpz/gr-blocklist-ips.rpz`](rpz/gr-blocklist-ips.rpz) | `32.D.C.B.A.rpz-ip CNAME .` answers NXDOMAIN for any name that resolves to a listed address. See [below](#blocking-the-catalogues-ip-addresses). |
+| IP addresses, dnsmasq | dnsmasq | [`dnsmasq/gr-blocklist-ips.conf`](dnsmasq/gr-blocklist-ips.conf) | `bogus-nxdomain=A.B.C.D` answers NXDOMAIN for any name that resolves to a listed address. |
+| IP addresses, plain | Firewalls (nftables, iptables/ipset, pfSense/OPNsense aliases) | [`ips/gr-blocklist-ips.txt`](ips/gr-blocklist-ips.txt) | One IPv4 address per line. |
 
-Every file starts with a header giving the version, the number of entries and a fingerprint of the domain set. The
+Every file starts with a header giving the version, the number of entries and a fingerprint of the domain set (or,
+for the IP lists, of the address set). The
 same domains always produce the same files. Do not edit them by hand: they are regenerated on every update.
 
 Download URLs (replace the path for other formats):
@@ -73,7 +83,8 @@ https://github.com/mtheofy/gr-blocklist/releases/latest/download/gr-blocklist-ad
 ```
 
 Release file names: `gr-blocklist-adblock.txt`, `gr-blocklist-dnsmasq.conf`, `gr-blocklist.rpz`,
-`gr-blocklist-wildcard.rpz`, `gr-blocklist-wildcard.txt`, `domains.txt` and `SHA256SUMS`.
+`gr-blocklist-wildcard.rpz`, `gr-blocklist-wildcard.txt`, `domains.txt`, `gr-blocklist-ips.txt`,
+`gr-blocklist-ips-dnsmasq.conf`, `gr-blocklist-ips.rpz` and `SHA256SUMS`.
 
 ## Installation examples
 
@@ -181,6 +192,85 @@ In pfBlockerNG add it as a DNSBL feed and enable wildcard blocking for that feed
 whether your product blocks subdomains of a listed name. If it only blocks exact names, use the plain list
 (`domains/gr-blocklist.txt`) instead.
 
+## Blocking the catalogue's IP addresses
+
+Some catalogue entries are IPv4 addresses rather than domains. They are kept out of the domain lists and published
+in three separate files. Using them is optional; read these limits first:
+
+- **DNS can only stop names that resolve to a listed address.** A DNS filter answers NXDOMAIN when a lookup's answer
+  contains a listed address. A link that uses the bare address (`http://192.0.2.1/...`) never asks DNS, so only a
+  firewall can block it.
+- **Shared hosting.** One address can serve many unrelated websites. Blocking it blocks all of them, including
+  legitimate ones. If a site you need stops working, remove that address from your copy or allowlist the site.
+- Private, reserved and well-known public DNS resolver addresses are never included.
+
+### BIND 9
+
+Load `rpz/gr-blocklist-ips.rpz` as a second response-policy zone next to the domain zone (same steps as
+[above](#bind-9-rpz)):
+
+```text
+response-policy { zone "rpz.gr-blocklist"; zone "rpz-ip.gr-blocklist"; };
+
+zone "rpz-ip.gr-blocklist" {
+    type primary;
+    file "/etc/bind/rpz/gr-blocklist-ips.rpz";
+    allow-query { none; };
+};
+```
+
+Check it first with `named-checkzone rpz-ip.gr-blocklist /etc/bind/rpz/gr-blocklist-ips.rpz`.
+
+### Unbound
+
+Unbound 1.10 or newer, with `respip` in `module-config` as shown [above](#unbound-rpz). Add a second `rpz:` block:
+
+```text
+rpz:
+    name: "rpz-ip.gr-blocklist"
+    zonefile: "/etc/unbound/rpz/gr-blocklist-ips.rpz"
+    rpz-log: yes
+    rpz-log-name: "gr-blocklist-ips"
+```
+
+### dnsmasq and Pi-hole
+
+```bash
+curl -fsSL -o /etc/dnsmasq.d/gr-blocklist-ips.conf \
+  https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf
+dnsmasq --test && systemctl restart dnsmasq
+```
+
+For Pi-hole, put the file in `/etc/dnsmasq.d/` as for the [domain list](#pi-hole) and run `pihole reloaddns`. The file
+has been tested with dnsmasq, not with Pi-hole itself.
+
+### Firewalls
+
+Use `ips/gr-blocklist-ips.txt`, which also stops direct connections. Example with nftables:
+
+```bash
+curl -fsSL -o /etc/gr-blocklist-ips.txt \
+  https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/ips/gr-blocklist-ips.txt
+
+nft add table inet grbl
+nft add set inet grbl bad '{ type ipv4_addr; }'
+nft add chain inet grbl out '{ type filter hook output priority 0; }'
+nft add chain inet grbl fwd '{ type filter hook forward priority 0; }'
+nft add rule inet grbl out ip daddr @bad drop
+nft add rule inet grbl fwd ip daddr @bad drop
+nft add element inet grbl bad "{ $(grep -vE '^\s*(#|$)' /etc/gr-blocklist-ips.txt | paste -sd, -) }"
+```
+
+These commands do not survive a reboot; add the table to `/etc/nftables.conf` or your firewall's own configuration
+to keep it.
+
+pfSense and OPNsense can load the same URL as a URL table alias.
+
+### AdGuard Home
+
+No IP list is published for AdGuard Home, because its handling of address rules has not been verified. Use the
+domain list there, and a firewall for the addresses.
+
 ## Usage examples
 
 ```bash
@@ -257,6 +347,7 @@ Security problems with the published files are reported privately: see [SECURITY
 | Release version | 0.1.1 |
 | Domains listed | 335 |
 | Root domains (wildcard list) | 328 |
+| IPv4 addresses (IP lists) | 11 |
 | Entries under `.gr` | 10 |
 | Distinct top-level domains | 53 |
 
@@ -298,6 +389,11 @@ nothing in a DNS filter.
 **Which format should I choose?**
 Use the format your software reads natively (see the table above). If it blocks subdomains of a listed name, the
 wildcard root list is the smallest.
+
+**Why are the IP addresses in separate files?**
+DNS filters treat an address very differently from a domain (it matches answers, not names), and blocking an address
+can affect unrelated sites on the same server. Keeping them separate lets you choose. See
+[Blocking the catalogue's IP addresses](#blocking-the-catalogues-ip-addresses).
 
 **Are IDN (non-Latin) domains supported?**
 Yes, as punycode (`xn--...`).

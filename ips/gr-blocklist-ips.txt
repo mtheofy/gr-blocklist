@@ -1,0 +1,21 @@
+# Title: GR Blocklist (IPv4 addresses, for firewalls)
+# Description: Greek phishing, scam and malware sites from the National Cybersecurity Authority catalogue, for defensive DNS filtering.
+# Homepage: https://github.com/mtheofy/gr-blocklist
+# License: GPL-3.0-only
+# Version: 0.1.1
+# Entries: 11
+# Source-fingerprint: c2aa8fdfd2f6196f
+# Listing an entry is not an accusation of criminal behaviour. Defensive use only.
+# Blocking these addresses also blocks any other site hosted on them.
+#
+45.74.31.41
+45.153.126.223
+65.20.92.170
+72.5.42.230
+89.46.234.50
+94.46.172.118
+118.128.151.28
+148.113.46.187
+151.236.22.111
+192.121.47.20
+217.60.237.166

@@ -20,6 +20,9 @@ body:
         - rpz/gr-blocklist-wildcard.rpz
         - wildcard/gr-blocklist-wildcard.txt
         - domains/gr-blocklist.txt
+        - ips/gr-blocklist-ips.txt
+        - dnsmasq/gr-blocklist-ips.conf
+        - rpz/gr-blocklist-ips.rpz
         - A release download
         - All of them / not sure
     validations:
