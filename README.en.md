@@ -17,6 +17,7 @@ sites aimed at Greek users), in formats that DNS filters and firewalls can load.
 - [Reporting problems](#reporting-problems)
 - [Statistics](#statistics)
 - [FAQ](#faq)
+- [How this project was made](#how-this-project-was-made)
 - [License](#license) and [Disclaimer](#disclaimer)
 
 ## Source
@@ -146,6 +147,21 @@ Yes, as punycode (`xn--...`).
 
 **Where is the code that builds the lists?**
 It is maintained privately; this repository holds the published lists only.
+
+## How this project was made
+
+This repository and the private tooling that builds the lists were developed with the help of AI tools
+(Claude Code, by Anthropic), directed and reviewed by the maintainer. The maintainer has extensive experience in
+network and DNS administration and in traditional Unix/Linux system administration.
+
+- The published lists match the Authority's catalogue, apart from the safety exclusions described under
+  [Source](#source). Every sync compares the lists with the catalogue, and more than 200 automated tests run before
+  anything is published.
+- The DNS files have been loaded and tested in BIND, Unbound and dnsmasq.
+- The maintainer uses these lists on his own systems.
+
+AI-assisted code can contain mistakes, like any code. See the [Disclaimer](#disclaimer), and report technical
+problems by [opening an issue](../../issues/new/choose).
 
 ## License
 
