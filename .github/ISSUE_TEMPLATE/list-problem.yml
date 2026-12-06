@@ -8,7 +8,7 @@ body:
       value: |
         Thank you for reporting. This form is **only for technical problems with the published files**.
         Requests to add or remove a domain are not accepted here: the list mirrors the National Cybersecurity
-        Authority's catalogue, so please contact the Authority at https://cyber.gov.gr/ instead.
+        Authority's catalogue, so please contact the Authority at https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/ instead.
   - type: dropdown
     id: file
     attributes:

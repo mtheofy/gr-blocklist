@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: A domain is wrongly listed, or a malicious domain is missing
-    url: https://cyber.gov.gr/
+    url: https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/
     about: This list only mirrors the National Cybersecurity Authority's catalogue. Please contact the Authority; its changes reach this list at the next update.
   - name: Report a security problem with the published files
     url: https://github.com/mtheofy/gr-blocklist/security/advisories/new
