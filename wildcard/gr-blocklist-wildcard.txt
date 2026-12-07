@@ -3,10 +3,10 @@
 # Homepage: https://github.com/mtheofy/gr-blocklist
 # License: GPL-3.0-only
 # Version: 0.2.1
-# Entries: 328
-# Source-fingerprint: 8934fc4f5692a7e2
+# Entries: 348
+# Source-fingerprint: febccc79444e3657
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
-# Collapsed from 335 master entries: a subdomain is dropped when its parent is listed.
+# Collapsed from 357 master entries: a subdomain is dropped when its parent is listed.
 #
 002myaade-port6373.xyz
 11gov.top
@@ -60,9 +60,11 @@ covid-free-gr-wallet.apkcafe.in
 covid-free-gr.apk.gold
 covid-free-gr.apkcafe.in
 cyprusinformasions.com
+dcshoes-greece.com
 ddduuuppp.com
 dfc.rs
 dfynesgreece.gr
+dilosi.services.govgr.work
 dilosiservicesgovgr.online
 dom.sh8.no
 download.lovebayehks.top
@@ -127,6 +129,7 @@ ggvgov.top
 gov-gr.apkcafe.in
 gov-gr.app
 gov-gr.site
+gov.architektwienstest.de
 govc.cc
 govcargr.cam
 govcargr.com
@@ -143,6 +146,7 @@ govgro.lol
 govgrp.lol
 govgrs.lol
 govgrt.lol
+govgrx.top
 govgry.top
 govicgr.shop
 govigr.com
@@ -152,8 +156,8 @@ govzgr.com
 gr-1t3e-ebanking-nbg.psifiakes-lyseis.com
 gr-7a5w-ebanking-nbg.psifiakes-lyseis.com
 gr-aiapp-power.com
+gr-nef-nef.shop
 gr-public.shop
-gr.ofarmakopoiosmogr.com
 gr853728.blogspot.com
 greeceonlineshops.com
 grgov.lol
@@ -161,6 +165,7 @@ grgov.tor
 grigorofarmako.gr
 grisrgov.shop
 grkgov.lol
+grvgov.lol
 health.outletsfree.com
 health.outletszone.org
 heraklionfarmakeio.com
@@ -219,6 +224,13 @@ myhealth1.apkcafe.in
 mynewalpa.photo-frame.com
 n55jqo6kv6ox4v553opk5w4qye0xulhd.lambda-url.eu-south-1.on.aws
 nbggr.com
+nef-nef.life
+nef-nef.live
+nefnef.homes
+nefnef.shop
+nefnefgr.homes
+nefnefhomeware.shop
+nefnefsale.shop
 netgate.hyperlog.gr
 nexeuriva.com
 nginxmysql.com
@@ -227,12 +239,15 @@ nochbesserleben.com
 nyddyi-kp.myshopify.com
 nygvve-2026.com
 ofarma.grsvip.shop
+ofarmakopoiosmogr.com
 ofarmakopoiosmou-gr.buy-vera.com
 ofarmakopoiosmou-gr.com
 ofarmakopoiosmou-gr.deal-vera.com
 ofarmakopoiosmou-gr.org
 ofarmakopoiosmou-sale.top
+ofarmakopoiosmou.co
 ofarmakopoiosmou.deals-gr.shop
+ofarmakopoiosmou.farmecialoreto.shop
 ofarmakopoiosmou.gr-vip.com
 ofarmakopoiosmou.grpromo.shop
 ofarmakopoiosmou.grsale.shop
@@ -240,6 +255,9 @@ ofarmakopoiosmou.outleteustore.com
 ofarmakopoiosmou.outletmalleu.com
 ofarmakopoiosmou.outletszone.org
 ofarmakopoiosmou.pimkieoutlets.co
+ofarmakopoiosmougr.com
+ofarmakopoiosmous.com
+ofarmakopoiosmousale.com
 oogov.top
 optima-php-preview--zekzelt.replit.app
 optima.wp1.host
@@ -267,7 +285,6 @@ realgroup.pw
 recephdetailsguest-prestayconfirmation.com
 repolika-public-html-opmitagronline.replit.app
 rmkua45nrmfkyenamvdw4ldoaq0tgquw.lambda-url.eu-south-1.on.aws
-sale.ofarmakopoiosmogr.com
 secure.profile-nbg.online
 serviefka.web.app
 servisappefkra.web.app
@@ -307,6 +324,7 @@ triuinl.shop
 triuor.shop
 trustcardcoin.co
 tsakiris-mallas.club
+tsakirishoe.shop
 tsakirissmallas.shop
 twerpro.shop
 twgov.top
@@ -317,9 +335,11 @@ unilqo-greece.com
 united-bank-online.vercel.app
 vekchrysa-cmd.github.io
 vibtee.com
+victorinox-greece.com
 viva-enimerosi.com
 viva-epanenergosi.com
 voithas-logariasmoflixs.com
+vouchers.my-gcv.gr
 wealthy-teal-5aryujrm.edgeone.dev
 webshell.lol
 ww1.gsis.ph

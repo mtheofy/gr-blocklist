@@ -3,14 +3,14 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.2.1
-; Entries: 328
-; Source-fingerprint: 8934fc4f5692a7e2
+; Entries: 348
+; Source-fingerprint: febccc79444e3657
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1796562081 ; serial
+    1796659307 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -121,12 +121,16 @@ covid-free-gr.apkcafe.in CNAME .
 *.covid-free-gr.apkcafe.in CNAME .
 cyprusinformasions.com CNAME .
 *.cyprusinformasions.com CNAME .
+dcshoes-greece.com CNAME .
+*.dcshoes-greece.com CNAME .
 ddduuuppp.com CNAME .
 *.ddduuuppp.com CNAME .
 dfc.rs CNAME .
 *.dfc.rs CNAME .
 dfynesgreece.gr CNAME .
 *.dfynesgreece.gr CNAME .
+dilosi.services.govgr.work CNAME .
+*.dilosi.services.govgr.work CNAME .
 dilosiservicesgovgr.online CNAME .
 *.dilosiservicesgovgr.online CNAME .
 dom.sh8.no CNAME .
@@ -255,6 +259,8 @@ gov-gr.app CNAME .
 *.gov-gr.app CNAME .
 gov-gr.site CNAME .
 *.gov-gr.site CNAME .
+gov.architektwienstest.de CNAME .
+*.gov.architektwienstest.de CNAME .
 govc.cc CNAME .
 *.govc.cc CNAME .
 govcargr.cam CNAME .
@@ -287,6 +293,8 @@ govgrs.lol CNAME .
 *.govgrs.lol CNAME .
 govgrt.lol CNAME .
 *.govgrt.lol CNAME .
+govgrx.top CNAME .
+*.govgrx.top CNAME .
 govgry.top CNAME .
 *.govgry.top CNAME .
 govicgr.shop CNAME .
@@ -305,10 +313,10 @@ gr-7a5w-ebanking-nbg.psifiakes-lyseis.com CNAME .
 *.gr-7a5w-ebanking-nbg.psifiakes-lyseis.com CNAME .
 gr-aiapp-power.com CNAME .
 *.gr-aiapp-power.com CNAME .
+gr-nef-nef.shop CNAME .
+*.gr-nef-nef.shop CNAME .
 gr-public.shop CNAME .
 *.gr-public.shop CNAME .
-gr.ofarmakopoiosmogr.com CNAME .
-*.gr.ofarmakopoiosmogr.com CNAME .
 gr853728.blogspot.com CNAME .
 *.gr853728.blogspot.com CNAME .
 greeceonlineshops.com CNAME .
@@ -323,6 +331,8 @@ grisrgov.shop CNAME .
 *.grisrgov.shop CNAME .
 grkgov.lol CNAME .
 *.grkgov.lol CNAME .
+grvgov.lol CNAME .
+*.grvgov.lol CNAME .
 health.outletsfree.com CNAME .
 *.health.outletsfree.com CNAME .
 health.outletszone.org CNAME .
@@ -439,6 +449,20 @@ n55jqo6kv6ox4v553opk5w4qye0xulhd.lambda-url.eu-south-1.on.aws CNAME .
 *.n55jqo6kv6ox4v553opk5w4qye0xulhd.lambda-url.eu-south-1.on.aws CNAME .
 nbggr.com CNAME .
 *.nbggr.com CNAME .
+nef-nef.life CNAME .
+*.nef-nef.life CNAME .
+nef-nef.live CNAME .
+*.nef-nef.live CNAME .
+nefnef.homes CNAME .
+*.nefnef.homes CNAME .
+nefnef.shop CNAME .
+*.nefnef.shop CNAME .
+nefnefgr.homes CNAME .
+*.nefnefgr.homes CNAME .
+nefnefhomeware.shop CNAME .
+*.nefnefhomeware.shop CNAME .
+nefnefsale.shop CNAME .
+*.nefnefsale.shop CNAME .
 netgate.hyperlog.gr CNAME .
 *.netgate.hyperlog.gr CNAME .
 nexeuriva.com CNAME .
@@ -455,6 +479,8 @@ nygvve-2026.com CNAME .
 *.nygvve-2026.com CNAME .
 ofarma.grsvip.shop CNAME .
 *.ofarma.grsvip.shop CNAME .
+ofarmakopoiosmogr.com CNAME .
+*.ofarmakopoiosmogr.com CNAME .
 ofarmakopoiosmou-gr.buy-vera.com CNAME .
 *.ofarmakopoiosmou-gr.buy-vera.com CNAME .
 ofarmakopoiosmou-gr.com CNAME .
@@ -465,8 +491,12 @@ ofarmakopoiosmou-gr.org CNAME .
 *.ofarmakopoiosmou-gr.org CNAME .
 ofarmakopoiosmou-sale.top CNAME .
 *.ofarmakopoiosmou-sale.top CNAME .
+ofarmakopoiosmou.co CNAME .
+*.ofarmakopoiosmou.co CNAME .
 ofarmakopoiosmou.deals-gr.shop CNAME .
 *.ofarmakopoiosmou.deals-gr.shop CNAME .
+ofarmakopoiosmou.farmecialoreto.shop CNAME .
+*.ofarmakopoiosmou.farmecialoreto.shop CNAME .
 ofarmakopoiosmou.gr-vip.com CNAME .
 *.ofarmakopoiosmou.gr-vip.com CNAME .
 ofarmakopoiosmou.grpromo.shop CNAME .
@@ -481,6 +511,12 @@ ofarmakopoiosmou.outletszone.org CNAME .
 *.ofarmakopoiosmou.outletszone.org CNAME .
 ofarmakopoiosmou.pimkieoutlets.co CNAME .
 *.ofarmakopoiosmou.pimkieoutlets.co CNAME .
+ofarmakopoiosmougr.com CNAME .
+*.ofarmakopoiosmougr.com CNAME .
+ofarmakopoiosmous.com CNAME .
+*.ofarmakopoiosmous.com CNAME .
+ofarmakopoiosmousale.com CNAME .
+*.ofarmakopoiosmousale.com CNAME .
 oogov.top CNAME .
 *.oogov.top CNAME .
 optima-php-preview--zekzelt.replit.app CNAME .
@@ -535,8 +571,6 @@ repolika-public-html-opmitagronline.replit.app CNAME .
 *.repolika-public-html-opmitagronline.replit.app CNAME .
 rmkua45nrmfkyenamvdw4ldoaq0tgquw.lambda-url.eu-south-1.on.aws CNAME .
 *.rmkua45nrmfkyenamvdw4ldoaq0tgquw.lambda-url.eu-south-1.on.aws CNAME .
-sale.ofarmakopoiosmogr.com CNAME .
-*.sale.ofarmakopoiosmogr.com CNAME .
 secure.profile-nbg.online CNAME .
 *.secure.profile-nbg.online CNAME .
 serviefka.web.app CNAME .
@@ -615,6 +649,8 @@ trustcardcoin.co CNAME .
 *.trustcardcoin.co CNAME .
 tsakiris-mallas.club CNAME .
 *.tsakiris-mallas.club CNAME .
+tsakirishoe.shop CNAME .
+*.tsakirishoe.shop CNAME .
 tsakirissmallas.shop CNAME .
 *.tsakirissmallas.shop CNAME .
 twerpro.shop CNAME .
@@ -635,12 +671,16 @@ vekchrysa-cmd.github.io CNAME .
 *.vekchrysa-cmd.github.io CNAME .
 vibtee.com CNAME .
 *.vibtee.com CNAME .
+victorinox-greece.com CNAME .
+*.victorinox-greece.com CNAME .
 viva-enimerosi.com CNAME .
 *.viva-enimerosi.com CNAME .
 viva-epanenergosi.com CNAME .
 *.viva-epanenergosi.com CNAME .
 voithas-logariasmoflixs.com CNAME .
 *.voithas-logariasmoflixs.com CNAME .
+vouchers.my-gcv.gr CNAME .
+*.vouchers.my-gcv.gr CNAME .
 wealthy-teal-5aryujrm.edgeone.dev CNAME .
 *.wealthy-teal-5aryujrm.edgeone.dev CNAME .
 webshell.lol CNAME .
