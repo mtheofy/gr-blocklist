@@ -98,26 +98,26 @@ If you believe a domain is wrongly listed, or a malicious domain is missing, con
 | Metric | Value |
 | --- | ---: |
 | Release version | 0.2.1 |
-| Domains listed | 357 |
-| Root domains (wildcard list) | 348 |
+| Domains listed | 380 |
+| Root domains (wildcard list) | 370 |
 | IPv4 addresses (IP lists) | 11 |
-| Entries under `.gr` | 11 |
+| Entries under `.gr` | 13 |
 | Distinct top-level domains | 56 |
 
 Most common top-level domains:
 
 | TLD | Entries |
 | --- | ---: |
-| `.com` | 120 |
+| `.com` | 132 |
 | `.top` | 35 |
-| `.app` | 27 |
-| `.lol` | 24 |
+| `.app` | 30 |
+| `.lol` | 25 |
 | `.shop` | 24 |
-| `.cc` | 12 |
-| `.gr` | 11 |
+| `.cc` | 15 |
+| `.gr` | 13 |
+| `.org` | 9 |
 | `.net` | 8 |
 | `.br` | 7 |
-| `.org` | 7 |
 
 <!-- STATS:END -->
 

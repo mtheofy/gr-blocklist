@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/mtheofy/gr-blocklist
 ! License: GPL-3.0-only
 ! Version: 0.2.1
-! Entries: 357
-! Source-fingerprint: febccc79444e3657
+! Entries: 380
+! Source-fingerprint: 979293a27aa95f74
 ! Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ! Expires: 1 day
 !
@@ -23,6 +23,7 @@
 ||acscourier.97125.space^
 ||acscourier.xzzagp.cfd^
 ||acsergc.eu.cc^
+||acserlc.eu.cc^
 ||acsersc.eu.cc^
 ||admin-support-update-com.weebly.com^
 ||admin-update-com.weebly.com^
@@ -41,6 +42,13 @@
 ||appkefla.web.app^
 ||army-market.org^
 ||asstace.com.br^
+||astyn.gr^
+||astynomai.com^
+||astynomia.org^
+||astynomiae.com^
+||astynomiag.com^
+||astynomiar.com^
+||astyonmia.org^
 ||athens-farmakeio.com^
 ||athensfarmakeio.com^
 ||athivor.com^
@@ -58,6 +66,7 @@
 ||cccgov.top^
 ||ccmgov.top^
 ||ccxgov.top^
+||ciclusengenharia.com^
 ||client.fxproeugroup.com^
 ||concursoibge.click^
 ||cosmassportsaleshop.com^
@@ -69,6 +78,7 @@
 ||ddduuuppp.com^
 ||dfc.rs^
 ||dfynesgreece.gr^
+||dhlagrs.gu.cc^
 ||dilosi.services.govgr.work^
 ||dilosiservicesgovgr.online^
 ||dom.sh8.no^
@@ -82,6 +92,7 @@
 ||efka-app.web.app^
 ||efka-apps.web.app^
 ||efkaapp.web.app^
+||efkakritiki.web.app^
 ||efkappforma.web.app^
 ||efkaserviso.web.app^
 ||efkasoapp.web.app^
@@ -99,6 +110,7 @@
 ||elasigr.com^
 ||elaslgr.com^
 ||elaszgr.com^
+||electrolytesgreece.com^
 ||elgov.top^
 ||ellada-farmakeio.com^
 ||ellinikoschronos.com^
@@ -138,6 +150,7 @@
 ||govc.cc^
 ||govcargr.cam^
 ||govcargr.com^
+||govcat.cc^
 ||govgov.top^
 ||govgr.cc^
 ||govgr.lat^
@@ -159,8 +172,10 @@
 ||govorgrl.shop^
 ||govzgr.com^
 ||gr-1t3e-ebanking-nbg.psifiakes-lyseis.com^
+||gr-2n1k-business-ebanking-nbg.elektronikes-ypiresies.com^
 ||gr-7a5w-ebanking-nbg.psifiakes-lyseis.com^
 ||gr-aiapp-power.com^
+||gr-gov.lol^
 ||gr-nef-nef.shop^
 ||gr-public.shop^
 ||gr.ofarmakopoiosmogr.com^
@@ -183,6 +198,7 @@
 ||indagowrenk.info^
 ||ipf.org.pl^
 ||itrgov.lol^
+||jblgreece-gr.gr^
 ||je4ft3gn8vxudum.icu^
 ||jhfeletronica.com.br^
 ||joinclub44.com^
@@ -216,9 +232,12 @@
 ||medicsoftware.com.my^
 ||mmggov.top^
 ||mmgov.top^
+||my.land-cdn.com^
+||myaade-eb.web.app^
 ||myaade-taxisnet.services^
 ||myaade-taxisnet.trustcardcoin.com^
 ||myaade.viewdns.net^
+||myaadeforma.web.app^
 ||myalpha-app-greece-support.cheapuksleepingtablets.com^
 ||myalpha-online-secure-fsckesxo5-bb-af1a.vercel.app^
 ||myalpha-online-secure.vercel.app^
@@ -272,6 +291,8 @@
 ||orthopedikosverikokakis.gr^
 ||p55abnw2pnsz0bo.icu^
 ||paradosifarmakou.gr^
+||parkpala.com^
+||parkpla.com^
 ||patgov.lol^
 ||pengov.lol^
 ||pharmacy-chatzinikolaou.com^
@@ -342,11 +363,13 @@
 ||u9667857.ct.sendgrid.net^
 ||unilqo-greece.com^
 ||united-bank-online.vercel.app^
+||us.list-manage.com^
 ||vekchrysa-cmd.github.io^
 ||vibtee.com^
 ||victorinox-greece.com^
 ||viva-enimerosi.com^
 ||viva-epanenergosi.com^
+||vocherm.com^
 ||voithas-logariasmoflixs.com^
 ||vouchers.my-gcv.gr^
 ||wealthy-teal-5aryujrm.edgeone.dev^

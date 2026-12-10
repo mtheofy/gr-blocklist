@@ -3,14 +3,14 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.2.1
-; Entries: 348
-; Source-fingerprint: febccc79444e3657
+; Entries: 370
+; Source-fingerprint: 979293a27aa95f74
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1796659307 ; serial
+    1796918480 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -73,6 +73,20 @@ army-market.org CNAME .
 *.army-market.org CNAME .
 asstace.com.br CNAME .
 *.asstace.com.br CNAME .
+astyn.gr CNAME .
+*.astyn.gr CNAME .
+astynomai.com CNAME .
+*.astynomai.com CNAME .
+astynomia.org CNAME .
+*.astynomia.org CNAME .
+astynomiae.com CNAME .
+*.astynomiae.com CNAME .
+astynomiag.com CNAME .
+*.astynomiag.com CNAME .
+astynomiar.com CNAME .
+*.astynomiar.com CNAME .
+astyonmia.org CNAME .
+*.astyonmia.org CNAME .
 athens-farmakeio.com CNAME .
 *.athens-farmakeio.com CNAME .
 athensfarmakeio.com CNAME .
@@ -107,6 +121,8 @@ ccmgov.top CNAME .
 *.ccmgov.top CNAME .
 ccxgov.top CNAME .
 *.ccxgov.top CNAME .
+ciclusengenharia.com CNAME .
+*.ciclusengenharia.com CNAME .
 client.fxproeugroup.com CNAME .
 *.client.fxproeugroup.com CNAME .
 concursoibge.click CNAME .
@@ -129,6 +145,8 @@ dfc.rs CNAME .
 *.dfc.rs CNAME .
 dfynesgreece.gr CNAME .
 *.dfynesgreece.gr CNAME .
+dhlagrs.gu.cc CNAME .
+*.dhlagrs.gu.cc CNAME .
 dilosi.services.govgr.work CNAME .
 *.dilosi.services.govgr.work CNAME .
 dilosiservicesgovgr.online CNAME .
@@ -155,6 +173,8 @@ efka-apps.web.app CNAME .
 *.efka-apps.web.app CNAME .
 efkaapp.web.app CNAME .
 *.efkaapp.web.app CNAME .
+efkakritiki.web.app CNAME .
+*.efkakritiki.web.app CNAME .
 efkappforma.web.app CNAME .
 *.efkappforma.web.app CNAME .
 efkaserviso.web.app CNAME .
@@ -189,6 +209,8 @@ elaslgr.com CNAME .
 *.elaslgr.com CNAME .
 elaszgr.com CNAME .
 *.elaszgr.com CNAME .
+electrolytesgreece.com CNAME .
+*.electrolytesgreece.com CNAME .
 elgov.top CNAME .
 *.elgov.top CNAME .
 ellada-farmakeio.com CNAME .
@@ -267,6 +289,8 @@ govcargr.cam CNAME .
 *.govcargr.cam CNAME .
 govcargr.com CNAME .
 *.govcargr.com CNAME .
+govcat.cc CNAME .
+*.govcat.cc CNAME .
 govgov.top CNAME .
 *.govgov.top CNAME .
 govgr.cc CNAME .
@@ -309,10 +333,14 @@ govzgr.com CNAME .
 *.govzgr.com CNAME .
 gr-1t3e-ebanking-nbg.psifiakes-lyseis.com CNAME .
 *.gr-1t3e-ebanking-nbg.psifiakes-lyseis.com CNAME .
+gr-2n1k-business-ebanking-nbg.elektronikes-ypiresies.com CNAME .
+*.gr-2n1k-business-ebanking-nbg.elektronikes-ypiresies.com CNAME .
 gr-7a5w-ebanking-nbg.psifiakes-lyseis.com CNAME .
 *.gr-7a5w-ebanking-nbg.psifiakes-lyseis.com CNAME .
 gr-aiapp-power.com CNAME .
 *.gr-aiapp-power.com CNAME .
+gr-gov.lol CNAME .
+*.gr-gov.lol CNAME .
 gr-nef-nef.shop CNAME .
 *.gr-nef-nef.shop CNAME .
 gr-public.shop CNAME .
@@ -351,6 +379,8 @@ ipf.org.pl CNAME .
 *.ipf.org.pl CNAME .
 itrgov.lol CNAME .
 *.itrgov.lol CNAME .
+jblgreece-gr.gr CNAME .
+*.jblgreece-gr.gr CNAME .
 je4ft3gn8vxudum.icu CNAME .
 *.je4ft3gn8vxudum.icu CNAME .
 jhfeletronica.com.br CNAME .
@@ -417,12 +447,18 @@ mmggov.top CNAME .
 *.mmggov.top CNAME .
 mmgov.top CNAME .
 *.mmgov.top CNAME .
+my.land-cdn.com CNAME .
+*.my.land-cdn.com CNAME .
+myaade-eb.web.app CNAME .
+*.myaade-eb.web.app CNAME .
 myaade-taxisnet.services CNAME .
 *.myaade-taxisnet.services CNAME .
 myaade-taxisnet.trustcardcoin.com CNAME .
 *.myaade-taxisnet.trustcardcoin.com CNAME .
 myaade.viewdns.net CNAME .
 *.myaade.viewdns.net CNAME .
+myaadeforma.web.app CNAME .
+*.myaadeforma.web.app CNAME .
 myalpha-app-greece-support.cheapuksleepingtablets.com CNAME .
 *.myalpha-app-greece-support.cheapuksleepingtablets.com CNAME .
 myalpha-online-secure-fsckesxo5-bb-af1a.vercel.app CNAME .
@@ -529,6 +565,10 @@ p55abnw2pnsz0bo.icu CNAME .
 *.p55abnw2pnsz0bo.icu CNAME .
 paradosifarmakou.gr CNAME .
 *.paradosifarmakou.gr CNAME .
+parkpala.com CNAME .
+*.parkpala.com CNAME .
+parkpla.com CNAME .
+*.parkpla.com CNAME .
 patgov.lol CNAME .
 *.patgov.lol CNAME .
 pengov.lol CNAME .
@@ -667,6 +707,8 @@ unilqo-greece.com CNAME .
 *.unilqo-greece.com CNAME .
 united-bank-online.vercel.app CNAME .
 *.united-bank-online.vercel.app CNAME .
+us.list-manage.com CNAME .
+*.us.list-manage.com CNAME .
 vekchrysa-cmd.github.io CNAME .
 *.vekchrysa-cmd.github.io CNAME .
 vibtee.com CNAME .
@@ -677,6 +719,8 @@ viva-enimerosi.com CNAME .
 *.viva-enimerosi.com CNAME .
 viva-epanenergosi.com CNAME .
 *.viva-epanenergosi.com CNAME .
+vocherm.com CNAME .
+*.vocherm.com CNAME .
 voithas-logariasmoflixs.com CNAME .
 *.voithas-logariasmoflixs.com CNAME .
 vouchers.my-gcv.gr CNAME .
