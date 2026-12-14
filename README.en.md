@@ -103,9 +103,9 @@ If you believe a domain is wrongly listed, or a malicious domain is missing, con
 | Metric | Value |
 | --- | ---: |
 | Release version | 0.2.1 |
-| Domains in the catalogue (after safety exclusions) | 379 |
-| Held for review | 2 |
-| Declined after review | 0 |
+| Domains in the catalogue (after safety exclusions) | 377 |
+| Held for review | 0 |
+| Declined after review | 2 |
 | Gone from DNS for 14+ days (left out) | 0 |
 | Domains listed | 377 |
 | Root domains (wildcard list) | 373 |
