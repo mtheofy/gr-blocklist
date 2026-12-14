@@ -3,14 +3,14 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.2.1
-; Entries: 380
-; Source-fingerprint: 979293a27aa95f74
+; Entries: 377
+; Source-fingerprint: d5f635c98aa503c7
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1796918480 ; serial
+    1797254932 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -130,14 +130,12 @@ enimerosi-2026.com CNAME .
 enimerosi-gr.com CNAME .
 ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws CNAME .
 epikairopoiisigov.com CNAME .
-eu.cc CNAME .
 eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws CNAME .
 euro-gr.abrdns.com CNAME .
 eurobanktes.vip CNAME .
 ewelinaslaby.shop CNAME .
 ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
 exelixi2026.com CNAME .
-f005.backblazeb2.com CNAME .
 facaigov.homes CNAME .
 facredial.com CNAME .
 fairwaytosuccess.co.uk CNAME .
@@ -371,7 +369,6 @@ u49896308.ct.sendgrid.net CNAME .
 u9667857.ct.sendgrid.net CNAME .
 unilqo-greece.com CNAME .
 united-bank-online.vercel.app CNAME .
-us.list-manage.com CNAME .
 vekchrysa-cmd.github.io CNAME .
 vibtee.com CNAME .
 victorinox-greece.com CNAME .

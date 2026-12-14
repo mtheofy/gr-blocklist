@@ -3,14 +3,14 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.2.1
-; Entries: 370
-; Source-fingerprint: 979293a27aa95f74
+; Entries: 373
+; Source-fingerprint: d5f635c98aa503c7
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1796918480 ; serial
+    1797254932 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -33,6 +33,8 @@ $TTL 60
 *.8lrl9cv8wwsyr.s3.eu-south-1.amazonaws.com CNAME .
 9pttu.asia CNAME .
 *.9pttu.asia CNAME .
+aade-my.eu.cc CNAME .
+*.aade-my.eu.cc CNAME .
 aadegr.bond CNAME .
 *.aadegr.bond CNAME .
 accountalphas.bot.nu CNAME .
@@ -41,10 +43,18 @@ acscourier.97125.space CNAME .
 *.acscourier.97125.space CNAME .
 acscourier.xzzagp.cfd CNAME .
 *.acscourier.xzzagp.cfd CNAME .
+acsergc.eu.cc CNAME .
+*.acsergc.eu.cc CNAME .
+acserlc.eu.cc CNAME .
+*.acserlc.eu.cc CNAME .
+acsersc.eu.cc CNAME .
+*.acsersc.eu.cc CNAME .
 admin-support-update-com.weebly.com CNAME .
 *.admin-support-update-com.weebly.com CNAME .
 admin-update-com.weebly.com CNAME .
 *.admin-update-com.weebly.com CNAME .
+aiei.eu.cc CNAME .
+*.aiei.eu.cc CNAME .
 alfafarmakeio.com CNAME .
 *.alfafarmakeio.com CNAME .
 alpha-enimerosi.com CNAME .
@@ -233,8 +243,6 @@ ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws CNAME .
 *.ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws CNAME .
 epikairopoiisigov.com CNAME .
 *.epikairopoiisigov.com CNAME .
-eu.cc CNAME .
-*.eu.cc CNAME .
 eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws CNAME .
 *.eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws CNAME .
 euro-gr.abrdns.com CNAME .
@@ -247,8 +255,6 @@ ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
 *.ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
 exelixi2026.com CNAME .
 *.exelixi2026.com CNAME .
-f005.backblazeb2.com CNAME .
-*.f005.backblazeb2.com CNAME .
 facaigov.homes CNAME .
 *.facaigov.homes CNAME .
 facredial.com CNAME .
@@ -707,8 +713,6 @@ unilqo-greece.com CNAME .
 *.unilqo-greece.com CNAME .
 united-bank-online.vercel.app CNAME .
 *.united-bank-online.vercel.app CNAME .
-us.list-manage.com CNAME .
-*.us.list-manage.com CNAME .
 vekchrysa-cmd.github.io CNAME .
 *.vekchrysa-cmd.github.io CNAME .
 vibtee.com CNAME .
@@ -733,6 +737,8 @@ ww1.gsis.ph CNAME .
 *.ww1.gsis.ph CNAME .
 ww1.nfa.ph CNAME .
 *.ww1.nfa.ph CNAME .
+www.aade-me.eu.cc CNAME .
+*.www.aade-me.eu.cc CNAME .
 xe.925721.com CNAME .
 *.xe.925721.com CNAME .
 xxlgov.top CNAME .

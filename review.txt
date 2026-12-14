@@ -5,6 +5,8 @@
 # Ενημερώνεται μαζί με τις λίστες. Αιτήματα για μια εγγραφή απευθύνονται στην Εθνική Αρχή Κυβερνοασφάλειας.
 
 ## Held for review: probably a shared host of a widely used service / Σε αναμονή ελέγχου
+eu.cc   # held 2026-12-14: shared: the name is a public suffix; public suffix
+f005.backblazeb2.com   # held 2026-12-14: shared: popular host: f005.backblazeb2.com is #151,334 in the Umbrella hostname list; backblazeb2.com is #4,229 in Tranco
 
 ## Declined after review: never published / Απορρίφθηκαν μετά από έλεγχο
 

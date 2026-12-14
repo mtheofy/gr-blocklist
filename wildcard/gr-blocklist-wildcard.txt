@@ -3,10 +3,10 @@
 # Homepage: https://github.com/mtheofy/gr-blocklist
 # License: GPL-3.0-only
 # Version: 0.2.1
-# Entries: 370
-# Source-fingerprint: 979293a27aa95f74
+# Entries: 373
+# Source-fingerprint: d5f635c98aa503c7
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
-# Collapsed from 380 master entries: a subdomain is dropped when its parent is listed.
+# Collapsed from 377 master entries: a subdomain is dropped when its parent is listed.
 #
 002myaade-port6373.xyz
 11gov.top
@@ -16,12 +16,17 @@
 8coo6e.mom
 8lrl9cv8wwsyr.s3.eu-south-1.amazonaws.com
 9pttu.asia
+aade-my.eu.cc
 aadegr.bond
 accountalphas.bot.nu
 acscourier.97125.space
 acscourier.xzzagp.cfd
+acsergc.eu.cc
+acserlc.eu.cc
+acsersc.eu.cc
 admin-support-update-com.weebly.com
 admin-update-com.weebly.com
+aiei.eu.cc
 alfafarmakeio.com
 alpha-enimerosi.com
 alpha-gr-update.com
@@ -116,14 +121,12 @@ enimerosi-2026.com
 enimerosi-gr.com
 ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws
 epikairopoiisigov.com
-eu.cc
 eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws
 euro-gr.abrdns.com
 eurobanktes.vip
 ewelinaslaby.shop
 ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net
 exelixi2026.com
-f005.backblazeb2.com
 facaigov.homes
 facredial.com
 fairwaytosuccess.co.uk
@@ -353,7 +356,6 @@ u49896308.ct.sendgrid.net
 u9667857.ct.sendgrid.net
 unilqo-greece.com
 united-bank-online.vercel.app
-us.list-manage.com
 vekchrysa-cmd.github.io
 vibtee.com
 victorinox-greece.com
@@ -366,6 +368,7 @@ wealthy-teal-5aryujrm.edgeone.dev
 webshell.lol
 ww1.gsis.ph
 ww1.nfa.ph
+www.aade-me.eu.cc
 xe.925721.com
 xxlgov.top
 xxngov.top

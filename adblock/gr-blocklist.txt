@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/mtheofy/gr-blocklist
 ! License: GPL-3.0-only
 ! Version: 0.2.1
-! Entries: 380
-! Source-fingerprint: 979293a27aa95f74
+! Entries: 377
+! Source-fingerprint: d5f635c98aa503c7
 ! Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ! Expires: 1 day
 !
@@ -122,14 +122,12 @@
 ||enimerosi-gr.com^
 ||ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws^
 ||epikairopoiisigov.com^
-||eu.cc^
 ||eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws^
 ||euro-gr.abrdns.com^
 ||eurobanktes.vip^
 ||ewelinaslaby.shop^
 ||ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net^
 ||exelixi2026.com^
-||f005.backblazeb2.com^
 ||facaigov.homes^
 ||facredial.com^
 ||fairwaytosuccess.co.uk^
@@ -363,7 +361,6 @@
 ||u9667857.ct.sendgrid.net^
 ||unilqo-greece.com^
 ||united-bank-online.vercel.app^
-||us.list-manage.com^
 ||vekchrysa-cmd.github.io^
 ||vibtee.com^
 ||victorinox-greece.com^
