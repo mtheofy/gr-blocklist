@@ -25,11 +25,16 @@ sites aimed at Greek users), in formats that DNS filters and firewalls can load.
 **[Hellenic National Cybersecurity Authority, National Catalogue of Malicious Websites](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/)**
 (Εθνικός Κατάλογος Αποκλεισμού Κακόβουλων Ιστότοπων)
 
-- A mirror of the catalogue's active entries: what the Authority adds or revokes is added or removed here.
-  Nothing is added from other sources and nothing is removed on request.
+- A mirror of the catalogue's active entries: what the Authority adds or revokes is added or removed here,
+  with the exceptions below. Nothing is added from other sources and nothing is removed on request.
 - Left out for safety: malformed entries, public suffixes (`gr`, `com.gr`), Greek public-sector domains (e.g.
   gov.gr), and private, reserved or public DNS resolver addresses (e.g. Cloudflare 1.1.1.1, Google 8.8.8.8,
   Quad9 9.9.9.9, OpenDNS 208.67.222.222).
+- Also left out, each with the reason in [`review.txt`](review.txt):
+  - names that **no longer exist in DNS** for 14 days in a row (checked daily against Quad9's unfiltered
+    resolver); a name comes back the day it exists again;
+  - entries that look like a **shared host of a widely used service** (for example a newsletter service's link
+    host): blocking them would break the service for everyone, so they are held until the maintainer reviews them.
 - Not affiliated with the Authority. Its page is the authoritative record.
 
 ## Formats
@@ -98,9 +103,14 @@ If you believe a domain is wrongly listed, or a malicious domain is missing, con
 | Metric | Value |
 | --- | ---: |
 | Release version | 0.2.1 |
+| Domains in the catalogue (after safety exclusions) | 380 |
+| Held for review | 0 |
+| Declined after review | 0 |
+| Gone from DNS for 14+ days (left out) | 0 |
 | Domains listed | 380 |
 | Root domains (wildcard list) | 370 |
 | IPv4 addresses (IP lists) | 11 |
+| Validity period ended, still listed by the Authority (on -) | 0 |
 | Entries under `.gr` | 13 |
 | Distinct top-level domains | 56 |
 
@@ -137,7 +147,11 @@ It should not: public suffixes and Greek public-sector domains (e.g. gov.gr) are
 shared hosting (see [IP addresses](#ip-addresses)).
 
 **Why do some listed domains no longer resolve?**
-Attack domains often go dark and come back. An entry stays as long as it is in the catalogue.
+A name that has not existed in DNS for 14 days in a row is removed, and comes back if it reappears. A name in its
+first 14 days, or one whose lookups fail for other reasons (for example a server failure), stays listed.
+
+**Why is an entry of the catalogue missing from the list?**
+See [`review.txt`](review.txt): it lists every catalogue entry that is not published, with the reason.
 
 **Which format should I choose?**
 The one your software reads natively (see [Formats](#formats)).

@@ -1,0 +1,11 @@
+# GR Blocklist: catalogue entries that are not published, and why.
+# GR Blocklist: εγγραφές του καταλόγου που δεν δημοσιεύονται, και γιατί.
+#
+# Updated with the lists. Requests about an entry go to the National Cybersecurity Authority.
+# Ενημερώνεται μαζί με τις λίστες. Αιτήματα για μια εγγραφή απευθύνονται στην Εθνική Αρχή Κυβερνοασφάλειας.
+
+## Held for review: probably a shared host of a widely used service / Σε αναμονή ελέγχου
+
+## Declined after review: never published / Απορρίφθηκαν μετά από έλεγχο
+
+## Gone from DNS for 14 days or more: left out until they exist again / Ανύπαρκτα στο DNS
