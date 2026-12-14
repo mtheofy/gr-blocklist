@@ -102,7 +102,7 @@ If you believe a domain is wrongly listed, or a malicious domain is missing, con
 
 | Metric | Value |
 | --- | ---: |
-| Release version | 0.2.1 |
+| Release version | 0.3.0 |
 | Domains in the catalogue (after safety exclusions) | 377 |
 | Held for review | 0 |
 | Declined after review | 2 |
