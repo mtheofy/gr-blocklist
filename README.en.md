@@ -17,6 +17,7 @@ sites aimed at Greek users), in formats that DNS filters and firewalls can load.
 - [Reporting problems](#reporting-problems)
 - [Statistics](#statistics)
 - [FAQ](#faq)
+- [Credits](#credits)
 - [How this project was made](#how-this-project-was-made)
 - [License](#license) and [Disclaimer](#disclaimer)
 
@@ -161,6 +162,12 @@ Yes, as punycode (`xn--...`).
 
 **Where is the code that builds the lists?**
 It is maintained privately; this repository holds the published lists only.
+
+## Credits
+
+- **George Kargiotakis** ([void.gr](https://void.gr/)), maintainer of
+  [greek-adblockplus-filter](https://github.com/kargig/greek-adblockplus-filter), for his feedback, which led to
+  additional checks before catalogue entries are published.
 
 ## How this project was made
 
