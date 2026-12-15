@@ -3,14 +3,14 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.3.0
-; Entries: 373
-; Source-fingerprint: d5f635c98aa503c7
+; Entries: 388
+; Source-fingerprint: c77e1c03ceadef0a
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1797255877 ; serial
+    1797349485 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -135,6 +135,8 @@ ciclusengenharia.com CNAME .
 *.ciclusengenharia.com CNAME .
 client.fxproeugroup.com CNAME .
 *.client.fxproeugroup.com CNAME .
+cointrackerreport.com CNAME .
+*.cointrackerreport.com CNAME .
 concursoibge.click CNAME .
 *.concursoibge.click CNAME .
 cosmassportsaleshop.com CNAME .
@@ -273,6 +275,8 @@ farmakeiothessaloniki.com CNAME .
 *.farmakeiothessaloniki.com CNAME .
 fengov.lol CNAME .
 *.fengov.lol CNAME .
+flixvoitha-logariasmos.com CNAME .
+*.flixvoitha-logariasmos.com CNAME .
 formaappfka.web.app CNAME .
 *.formaappfka.web.app CNAME .
 formaefk.web.app CNAME .
@@ -281,6 +285,10 @@ formakfka.web.app CNAME .
 *.formakfka.web.app CNAME .
 ggvgov.top CNAME .
 *.ggvgov.top CNAME .
+gov-gr.apk.cafe CNAME .
+*.gov-gr.apk.cafe CNAME .
+gov-gr.apk.watch CNAME .
+*.gov-gr.apk.watch CNAME .
 gov-gr.apkcafe.in CNAME .
 *.gov-gr.apkcafe.in CNAME .
 gov-gr.app CNAME .
@@ -371,6 +379,8 @@ health.outletsfree.com CNAME .
 *.health.outletsfree.com CNAME .
 health.outletszone.org CNAME .
 *.health.outletszone.org CNAME .
+hellenicbrief.digital CNAME .
+*.hellenicbrief.digital CNAME .
 heraklionfarmakeio.com CNAME .
 *.heraklionfarmakeio.com CNAME .
 iadap.com.br CNAME .
@@ -453,8 +463,12 @@ mmggov.top CNAME .
 *.mmggov.top CNAME .
 mmgov.top CNAME .
 *.mmgov.top CNAME .
+mobilecryptowallet.net CNAME .
+*.mobilecryptowallet.net CNAME .
 my.land-cdn.com CNAME .
 *.my.land-cdn.com CNAME .
+myaade-dilosi.web.app CNAME .
+*.myaade-dilosi.web.app CNAME .
 myaade-eb.web.app CNAME .
 *.myaade-eb.web.app CNAME .
 myaade-taxisnet.services CNAME .
@@ -561,6 +575,8 @@ ofarmakopoiosmousale.com CNAME .
 *.ofarmakopoiosmousale.com CNAME .
 oogov.top CNAME .
 *.oogov.top CNAME .
+opneswechai.sviluppo.host CNAME .
+*.opneswechai.sviluppo.host CNAME .
 optima-php-preview--zekzelt.replit.app CNAME .
 *.optima-php-preview--zekzelt.replit.app CNAME .
 optima.wp1.host CNAME .
@@ -597,6 +613,8 @@ pqyzy-pliroforia.com CNAME .
 *.pqyzy-pliroforia.com CNAME .
 pr81cdpnsw764.s3.eu-south-1.amazonaws.com CNAME .
 *.pr81cdpnsw764.s3.eu-south-1.amazonaws.com CNAME .
+praktikeroutlet.shop CNAME .
+*.praktikeroutlet.shop CNAME .
 praktikersales.shop CNAME .
 *.praktikersales.shop CNAME .
 publishbychapter.org CNAME .
@@ -617,6 +635,10 @@ repolika-public-html-opmitagronline.replit.app CNAME .
 *.repolika-public-html-opmitagronline.replit.app CNAME .
 rmkua45nrmfkyenamvdw4ldoaq0tgquw.lambda-url.eu-south-1.on.aws CNAME .
 *.rmkua45nrmfkyenamvdw4ldoaq0tgquw.lambda-url.eu-south-1.on.aws CNAME .
+roblox.com.gr CNAME .
+*.roblox.com.gr CNAME .
+salemarts-eu.shop CNAME .
+*.salemarts-eu.shop CNAME .
 secure.profile-nbg.online CNAME .
 *.secure.profile-nbg.online CNAME .
 serviefka.web.app CNAME .
@@ -697,8 +719,14 @@ tsakiris-mallas.club CNAME .
 *.tsakiris-mallas.club CNAME .
 tsakirishoe.shop CNAME .
 *.tsakirishoe.shop CNAME .
+tsakirism.shop CNAME .
+*.tsakirism.shop CNAME .
+tsakiriss.shop CNAME .
+*.tsakiriss.shop CNAME .
 tsakirissmallas.shop CNAME .
 *.tsakirissmallas.shop CNAME .
+tupperwaregreece.com CNAME .
+*.tupperwaregreece.com CNAME .
 twerpro.shop CNAME .
 *.twerpro.shop CNAME .
 twgov.top CNAME .
@@ -755,6 +783,8 @@ yfood-greece.com CNAME .
 *.yfood-greece.com CNAME .
 yorkdrawingclasses.com CNAME .
 *.yorkdrawingclasses.com CNAME .
+yoursecure-nbg.gr CNAME .
+*.yoursecure-nbg.gr CNAME .
 ypiresias-pelatis.com CNAME .
 *.ypiresias-pelatis.com CNAME .
 ypiresies-elektronikes.com CNAME .

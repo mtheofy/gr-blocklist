@@ -3,10 +3,10 @@
 # Homepage: https://github.com/mtheofy/gr-blocklist
 # License: GPL-3.0-only
 # Version: 0.3.0
-# Entries: 373
-# Source-fingerprint: d5f635c98aa503c7
+# Entries: 388
+# Source-fingerprint: c77e1c03ceadef0a
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
-# Collapsed from 377 master entries: a subdomain is dropped when its parent is listed.
+# Collapsed from 392 master entries: a subdomain is dropped when its parent is listed.
 #
 002myaade-port6373.xyz
 11gov.top
@@ -67,6 +67,7 @@ ccmgov.top
 ccxgov.top
 ciclusengenharia.com
 client.fxproeugroup.com
+cointrackerreport.com
 concursoibge.click
 cosmassportsaleshop.com
 covid-free-gr-wallet.apkcafe.in
@@ -136,10 +137,13 @@ farmakeioena.com
 farmakeioonline24.com
 farmakeiothessaloniki.com
 fengov.lol
+flixvoitha-logariasmos.com
 formaappfka.web.app
 formaefk.web.app
 formakfka.web.app
 ggvgov.top
+gov-gr.apk.cafe
+gov-gr.apk.watch
 gov-gr.apkcafe.in
 gov-gr.app
 gov-gr.site
@@ -185,6 +189,7 @@ grkgov.lol
 grvgov.lol
 health.outletsfree.com
 health.outletszone.org
+hellenicbrief.digital
 heraklionfarmakeio.com
 iadap.com.br
 ibratin.online
@@ -226,7 +231,9 @@ mapsgovgr.abcdefghijklmnopqrstuvwxyz.gr
 medicsoftware.com.my
 mmggov.top
 mmgov.top
+mobilecryptowallet.net
 my.land-cdn.com
+myaade-dilosi.web.app
 myaade-eb.web.app
 myaade-taxisnet.services
 myaade-taxisnet.trustcardcoin.com
@@ -280,6 +287,7 @@ ofarmakopoiosmougr.com
 ofarmakopoiosmous.com
 ofarmakopoiosmousale.com
 oogov.top
+opneswechai.sviluppo.host
 optima-php-preview--zekzelt.replit.app
 optima.wp1.host
 orthopedikosverikokakis.gr
@@ -298,6 +306,7 @@ portal.re-dir.online
 potgov.lol
 pqyzy-pliroforia.com
 pr81cdpnsw764.s3.eu-south-1.amazonaws.com
+praktikeroutlet.shop
 praktikersales.shop
 publishbychapter.org
 qergov.lol
@@ -308,6 +317,8 @@ realgroup.pw
 recephdetailsguest-prestayconfirmation.com
 repolika-public-html-opmitagronline.replit.app
 rmkua45nrmfkyenamvdw4ldoaq0tgquw.lambda-url.eu-south-1.on.aws
+roblox.com.gr
+salemarts-eu.shop
 secure.profile-nbg.online
 serviefka.web.app
 servisappefkra.web.app
@@ -348,7 +359,10 @@ triuor.shop
 trustcardcoin.co
 tsakiris-mallas.club
 tsakirishoe.shop
+tsakirism.shop
+tsakiriss.shop
 tsakirissmallas.shop
+tupperwaregreece.com
 twerpro.shop
 twgov.top
 u1952791.ct.sendgrid.net
@@ -377,6 +391,7 @@ xxzgov.top
 yaogov.lol.gr
 yfood-greece.com
 yorkdrawingclasses.com
+yoursecure-nbg.gr
 ypiresias-pelatis.com
 ypiresies-elektronikes.com
 yun3.shop
