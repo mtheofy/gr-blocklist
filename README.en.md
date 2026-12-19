@@ -95,7 +95,7 @@ the catalogue.
 
 **Requests to add or remove a domain are not accepted here**, because the list only mirrors the official catalogue.
 If you believe a domain is wrongly listed, or a malicious domain is missing, contact the
-[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). Its changes reach this list at the next update, usually within 24 hours.
+[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). Its changes usually reach this list the same day.
 
 ## Statistics
 
