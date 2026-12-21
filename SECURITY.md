@@ -11,7 +11,7 @@ This repository publishes generated DNS block lists. Please report privately if 
 
 A single domain you believe is wrongly listed is **not** a security problem, and it is not handled here: the list
 mirrors the National Cybersecurity Authority's catalogue, so please contact the
-[Authority](https://cyber.gov.gr/) (see [Reporting problems](README.md#reporting-problems)).
+[Authority](https://cyber.gov.gr/) (see [Reporting problems](README.en.md#reporting-problems)).
 
 ## How to report
 
@@ -35,4 +35,4 @@ This is a volunteer project, so these are targets, not guarantees.
 - Prefer tagged releases and verify the download against `SHA256SUMS` from the same release.
 - Keep an allowlist in your own filter so that a mistaken entry can never lock you out of something essential.
 - Validate files before loading them (for example `named-checkzone` for RPZ and `dnsmasq --test` for dnsmasq). The
-  update scripts on the [installation pages](README.md#installation) show a safe pattern.
+  update scripts on the [installation pages](README.en.md#installation) show a safe pattern.
