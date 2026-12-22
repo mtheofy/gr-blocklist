@@ -111,7 +111,7 @@ If you believe a domain is wrongly listed, or a malicious domain is missing, con
 | Domains listed | 392 |
 | Root domains (wildcard list) | 388 |
 | IPv4 addresses (IP lists) | 11 |
-| Validity period ended, still listed by the Authority (on 2026-12-15) | 72 |
+| Validity period ended, still listed by the Authority (on 2026-12-15) | 71 |
 | Entries under `.gr` | 15 |
 | Distinct top-level domains | 57 |
 
