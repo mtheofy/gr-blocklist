@@ -52,9 +52,9 @@ sites aimed at Greek users), in formats that DNS filters and firewalls can load.
 | IP, dnsmasq | dnsmasq, Pi-hole | [`dnsmasq/gr-blocklist-ips.conf`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf) | names that resolve to a listed IP |
 | IP, plain | firewalls | [`ips/gr-blocklist-ips.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/ips/gr-blocklist-ips.txt) | one IPv4 address per line |
 
-Each file's header shows the version, the number of entries and a fingerprint of the data. The links above always
-serve the latest list. Fixed versions with SHA-256 checksums are on the
-[Releases](https://github.com/mtheofy/gr-blocklist/releases) page.
+Each file's header shows the version, the day the Authority last updated its catalogue, the number of entries and a
+fingerprint of the data. The links above always serve the latest list. Fixed versions with SHA-256 checksums are on
+the [Releases](https://github.com/mtheofy/gr-blocklist/releases) page.
 
 ## Installation
 

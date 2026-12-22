@@ -54,8 +54,9 @@ firewalls. Μόνο για αμυντική χρήση.
 | IP, dnsmasq | dnsmasq, Pi-hole | [`dnsmasq/gr-blocklist-ips.conf`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf) | ονόματα που κάνουν resolve σε διεύθυνση IP της λίστας |
 | IP, απλή | firewalls | [`ips/gr-blocklist-ips.txt`](https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/ips/gr-blocklist-ips.txt) | μία διεύθυνση IPv4 ανά γραμμή |
 
-Το header κάθε αρχείου δείχνει την έκδοση, το πλήθος των εγγραφών και ένα fingerprint των δεδομένων. Οι παραπάνω
-σύνδεσμοι δίνουν πάντα την τελευταία λίστα. Σταθερές εκδόσεις με SHA-256 checksums υπάρχουν στη σελίδα
+Το header κάθε αρχείου δείχνει την έκδοση, την ημέρα που η Αρχή ενημέρωσε τελευταία τον κατάλογό της, το πλήθος των
+εγγραφών και ένα fingerprint των δεδομένων. Οι παραπάνω σύνδεσμοι δίνουν πάντα την τελευταία λίστα. Σταθερές
+εκδόσεις με SHA-256 checksums υπάρχουν στη σελίδα
 [Releases](https://github.com/mtheofy/gr-blocklist/releases).
 
 ## Εγκατάσταση

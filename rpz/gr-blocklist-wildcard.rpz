@@ -3,6 +3,7 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.3.0
+; Catalogue updated: 2026-12-15
 ; Entries: 388
 ; Source-fingerprint: c77e1c03ceadef0a
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
@@ -10,7 +11,7 @@
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1797349485 ; serial
+    1797921260 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
