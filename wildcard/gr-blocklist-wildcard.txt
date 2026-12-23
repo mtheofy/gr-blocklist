@@ -4,10 +4,10 @@
 # License: GPL-3.0-only
 # Version: 0.3.0
 # Catalogue updated: 2026-12-23
-# Entries: 399
-# Source-fingerprint: fef05b0ec15f21bf
+# Entries: 409
+# Source-fingerprint: 3e927fd31ac5cc81
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
-# Collapsed from 403 master entries: a subdomain is dropped when its parent is listed.
+# Collapsed from 413 master entries: a subdomain is dropped when its parent is listed.
 #
 002myaade-port6373.xyz
 11gov.top
@@ -17,6 +17,7 @@
 8coo6e.mom
 8lrl9cv8wwsyr.s3.eu-south-1.amazonaws.com
 9pttu.asia
+aade-gr.info
 aade-my.eu.cc
 aadegr.bond
 accountalphas.bot.nu
@@ -148,7 +149,10 @@ gov-gr.apk.cafe
 gov-gr.apk.watch
 gov-gr.apkcafe.in
 gov-gr.app
+gov-gr.com
+gov-gr.org
 gov-gr.site
+gov-gr.top
 gov.architektwienstest.de
 govc.cc
 govcargr.cam
@@ -156,11 +160,14 @@ govcargr.com
 govcat.cc
 govgov.top
 govgr.cc
+govgr.info
 govgr.lat
 govgr.lol
+govgr.net
 govgra.click
 govgrc.lol
 govgrcar.com
+govgrd.lol
 govgre.lol
 govgrj.lol
 govgro.lol
@@ -210,12 +217,15 @@ kerdion-ai.io
 kkbgov.top
 kkcgov.top
 kkfgov.top
+kkigov.top
 kkkgov.top
+kklgov.top
 kkpnaoussas.gr
 kkqgov.top
 kksgov.top
 kkvgov.top
 kkxgov.top
+kkygov.top
 l7bcsnwc7nzr3uo.icu
 lambronze.com
 laufen57.de

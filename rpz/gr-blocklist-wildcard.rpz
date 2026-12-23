@@ -4,14 +4,14 @@
 ; License: GPL-3.0-only
 ; Version: 0.3.0
 ; Catalogue updated: 2026-12-23
-; Entries: 399
-; Source-fingerprint: fef05b0ec15f21bf
+; Entries: 409
+; Source-fingerprint: 3e927fd31ac5cc81
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1798037732 ; serial
+    1798039561 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -34,6 +34,8 @@ $TTL 60
 *.8lrl9cv8wwsyr.s3.eu-south-1.amazonaws.com CNAME .
 9pttu.asia CNAME .
 *.9pttu.asia CNAME .
+aade-gr.info CNAME .
+*.aade-gr.info CNAME .
 aade-my.eu.cc CNAME .
 *.aade-my.eu.cc CNAME .
 aadegr.bond CNAME .
@@ -296,8 +298,14 @@ gov-gr.apkcafe.in CNAME .
 *.gov-gr.apkcafe.in CNAME .
 gov-gr.app CNAME .
 *.gov-gr.app CNAME .
+gov-gr.com CNAME .
+*.gov-gr.com CNAME .
+gov-gr.org CNAME .
+*.gov-gr.org CNAME .
 gov-gr.site CNAME .
 *.gov-gr.site CNAME .
+gov-gr.top CNAME .
+*.gov-gr.top CNAME .
 gov.architektwienstest.de CNAME .
 *.gov.architektwienstest.de CNAME .
 govc.cc CNAME .
@@ -312,16 +320,22 @@ govgov.top CNAME .
 *.govgov.top CNAME .
 govgr.cc CNAME .
 *.govgr.cc CNAME .
+govgr.info CNAME .
+*.govgr.info CNAME .
 govgr.lat CNAME .
 *.govgr.lat CNAME .
 govgr.lol CNAME .
 *.govgr.lol CNAME .
+govgr.net CNAME .
+*.govgr.net CNAME .
 govgra.click CNAME .
 *.govgra.click CNAME .
 govgrc.lol CNAME .
 *.govgrc.lol CNAME .
 govgrcar.com CNAME .
 *.govgrcar.com CNAME .
+govgrd.lol CNAME .
+*.govgrd.lol CNAME .
 govgre.lol CNAME .
 *.govgre.lol CNAME .
 govgrj.lol CNAME .
@@ -420,8 +434,12 @@ kkcgov.top CNAME .
 *.kkcgov.top CNAME .
 kkfgov.top CNAME .
 *.kkfgov.top CNAME .
+kkigov.top CNAME .
+*.kkigov.top CNAME .
 kkkgov.top CNAME .
 *.kkkgov.top CNAME .
+kklgov.top CNAME .
+*.kklgov.top CNAME .
 kkpnaoussas.gr CNAME .
 *.kkpnaoussas.gr CNAME .
 kkqgov.top CNAME .
@@ -432,6 +450,8 @@ kkvgov.top CNAME .
 *.kkvgov.top CNAME .
 kkxgov.top CNAME .
 *.kkxgov.top CNAME .
+kkygov.top CNAME .
+*.kkygov.top CNAME .
 l7bcsnwc7nzr3uo.icu CNAME .
 *.l7bcsnwc7nzr3uo.icu CNAME .
 lambronze.com CNAME .

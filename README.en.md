@@ -104,12 +104,12 @@ If you believe a domain is wrongly listed, or a malicious domain is missing, con
 | Metric | Value |
 | --- | ---: |
 | Release version | 0.3.0 |
-| Domains in the catalogue (after safety exclusions) | 403 |
+| Domains in the catalogue (after safety exclusions) | 413 |
 | Held for review | 0 |
 | Declined after review | 2 |
 | Gone from DNS for 14+ days (left out) | 0 |
-| Domains listed | 403 |
-| Root domains (wildcard list) | 399 |
+| Domains listed | 413 |
+| Root domains (wildcard list) | 409 |
 | IPv4 addresses (IP lists) | 11 |
 | Validity period ended, still listed by the Authority (on 2026-12-23) | 91 |
 | Entries under `.gr` | 15 |
@@ -119,15 +119,15 @@ Most common top-level domains:
 
 | TLD | Entries |
 | --- | ---: |
-| `.com` | 133 |
-| `.top` | 43 |
+| `.com` | 134 |
+| `.top` | 47 |
 | `.app` | 32 |
 | `.shop` | 30 |
-| `.lol` | 25 |
+| `.lol` | 26 |
 | `.gr` | 15 |
 | `.cc` | 14 |
-| `.net` | 9 |
-| `.org` | 9 |
+| `.net` | 10 |
+| `.org` | 10 |
 | `.br` | 7 |
 
 <!-- STATS:END -->
