@@ -3,7 +3,7 @@
 # Homepage: https://github.com/mtheofy/gr-blocklist
 # License: GPL-3.0-only
 # Version: 0.3.0
-# Catalogue updated: 2026-12-22
+# Catalogue updated: 2026-12-23
 # Entries: 11
 # Source-fingerprint: c2aa8fdfd2f6196f
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.

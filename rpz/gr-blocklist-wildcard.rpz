@@ -3,15 +3,15 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.3.0
-; Catalogue updated: 2026-12-22
-; Entries: 388
-; Source-fingerprint: c77e1c03ceadef0a
+; Catalogue updated: 2026-12-23
+; Entries: 399
+; Source-fingerprint: fef05b0ec15f21bf
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1797943831 ; serial
+    1798037732 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -130,6 +130,8 @@ cccgov.top CNAME .
 *.cccgov.top CNAME .
 ccmgov.top CNAME .
 *.ccmgov.top CNAME .
+ccngov.top CNAME .
+*.ccngov.top CNAME .
 ccxgov.top CNAME .
 *.ccxgov.top CNAME .
 ciclusengenharia.com CNAME .
@@ -366,6 +368,8 @@ greeceonlineshops.com CNAME .
 *.greeceonlineshops.com CNAME .
 grgov.lol CNAME .
 *.grgov.lol CNAME .
+grgov.top CNAME .
+*.grgov.top CNAME .
 grgov.tor CNAME .
 *.grgov.tor CNAME .
 grigorofarmako.gr CNAME .
@@ -410,12 +414,18 @@ kahgov.lol CNAME .
 *.kahgov.lol CNAME .
 kerdion-ai.io CNAME .
 *.kerdion-ai.io CNAME .
+kkbgov.top CNAME .
+*.kkbgov.top CNAME .
+kkcgov.top CNAME .
+*.kkcgov.top CNAME .
 kkfgov.top CNAME .
 *.kkfgov.top CNAME .
 kkkgov.top CNAME .
 *.kkkgov.top CNAME .
 kkpnaoussas.gr CNAME .
 *.kkpnaoussas.gr CNAME .
+kkqgov.top CNAME .
+*.kkqgov.top CNAME .
 kksgov.top CNAME .
 *.kksgov.top CNAME .
 kkvgov.top CNAME .
@@ -468,6 +478,8 @@ mobilecryptowallet.net CNAME .
 *.mobilecryptowallet.net CNAME .
 my.land-cdn.com CNAME .
 *.my.land-cdn.com CNAME .
+myaade-app.web.app CNAME .
+*.myaade-app.web.app CNAME .
 myaade-dilosi.web.app CNAME .
 *.myaade-dilosi.web.app CNAME .
 myaade-eb.web.app CNAME .
@@ -604,6 +616,8 @@ pharmaoutlet.top CNAME .
 *.pharmaoutlet.top CNAME .
 plk-nameless-sun-6791.fly.dev CNAME .
 *.plk-nameless-sun-6791.fly.dev CNAME .
+politeianet-gr.shop CNAME .
+*.politeianet-gr.shop CNAME .
 polo-gr.shop CNAME .
 *.polo-gr.shop CNAME .
 portal.re-dir.online CNAME .
@@ -746,6 +760,8 @@ vekchrysa-cmd.github.io CNAME .
 *.vekchrysa-cmd.github.io CNAME .
 vibtee.com CNAME .
 *.vibtee.com CNAME .
+vickosale.shop CNAME .
+*.vickosale.shop CNAME .
 victorinox-greece.com CNAME .
 *.victorinox-greece.com CNAME .
 viva-enimerosi.com CNAME .
@@ -770,6 +786,10 @@ www.aade-me.eu.cc CNAME .
 *.www.aade-me.eu.cc CNAME .
 xe.925721.com CNAME .
 *.xe.925721.com CNAME .
+xllgov.top CNAME .
+*.xllgov.top CNAME .
+xxbgov.top CNAME .
+*.xxbgov.top CNAME .
 xxlgov.top CNAME .
 *.xxlgov.top CNAME .
 xxngov.top CNAME .
@@ -792,5 +812,7 @@ ypiresies-elektronikes.com CNAME .
 *.ypiresies-elektronikes.com CNAME .
 yun3.shop CNAME .
 *.yun3.shop CNAME .
+zcgov.top CNAME .
+*.zcgov.top CNAME .
 zymisetoforeseto.com CNAME .
 *.zymisetoforeseto.com CNAME .

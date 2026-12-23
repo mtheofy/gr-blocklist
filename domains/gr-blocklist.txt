@@ -3,9 +3,9 @@
 # Homepage: https://github.com/mtheofy/gr-blocklist
 # License: GPL-3.0-only
 # Version: 0.3.0
-# Catalogue updated: 2026-12-22
-# Entries: 392
-# Source-fingerprint: c77e1c03ceadef0a
+# Catalogue updated: 2026-12-23
+# Entries: 403
+# Source-fingerprint: fef05b0ec15f21bf
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 #
 002myaade-port6373.xyz
@@ -64,6 +64,7 @@ catgov.top
 ccagov.top
 cccgov.top
 ccmgov.top
+ccngov.top
 ccxgov.top
 ciclusengenharia.com
 client.fxproeugroup.com
@@ -184,6 +185,7 @@ gr.ofarmakopoiosmou-gr.com
 gr853728.blogspot.com
 greeceonlineshops.com
 grgov.lol
+grgov.top
 grgov.tor
 grigorofarmako.gr
 grisrgov.shop
@@ -207,9 +209,12 @@ joinclub44.com
 joytrekpro.com
 kahgov.lol
 kerdion-ai.io
+kkbgov.top
+kkcgov.top
 kkfgov.top
 kkkgov.top
 kkpnaoussas.gr
+kkqgov.top
 kksgov.top
 kkvgov.top
 kkxgov.top
@@ -236,6 +241,7 @@ mmggov.top
 mmgov.top
 mobilecryptowallet.net
 my.land-cdn.com
+myaade-app.web.app
 myaade-dilosi.web.app
 myaade-eb.web.app
 myaade-taxisnet.services
@@ -304,6 +310,7 @@ pharmacy-chatzinikolaou.com
 pharmacy-sell.top
 pharmaoutlet.top
 plk-nameless-sun-6791.fly.dev
+politeianet-gr.shop
 polo-gr.shop
 portal.re-dir.online
 potgov.lol
@@ -376,6 +383,7 @@ unilqo-greece.com
 united-bank-online.vercel.app
 vekchrysa-cmd.github.io
 vibtee.com
+vickosale.shop
 victorinox-greece.com
 viva-enimerosi.com
 viva-epanenergosi.com
@@ -388,6 +396,8 @@ ww1.gsis.ph
 ww1.nfa.ph
 www.aade-me.eu.cc
 xe.925721.com
+xllgov.top
+xxbgov.top
 xxlgov.top
 xxngov.top
 xxvgov.top
@@ -399,4 +409,5 @@ yoursecure-nbg.gr
 ypiresias-pelatis.com
 ypiresies-elektronikes.com
 yun3.shop
+zcgov.top
 zymisetoforeseto.com

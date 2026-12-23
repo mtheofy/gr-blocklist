@@ -3,15 +3,15 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.3.0
-; Catalogue updated: 2026-12-22
-; Entries: 392
-; Source-fingerprint: c77e1c03ceadef0a
+; Catalogue updated: 2026-12-23
+; Entries: 403
+; Source-fingerprint: fef05b0ec15f21bf
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1797943831 ; serial
+    1798037732 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -74,6 +74,7 @@ catgov.top CNAME .
 ccagov.top CNAME .
 cccgov.top CNAME .
 ccmgov.top CNAME .
+ccngov.top CNAME .
 ccxgov.top CNAME .
 ciclusengenharia.com CNAME .
 client.fxproeugroup.com CNAME .
@@ -194,6 +195,7 @@ gr.ofarmakopoiosmou-gr.com CNAME .
 gr853728.blogspot.com CNAME .
 greeceonlineshops.com CNAME .
 grgov.lol CNAME .
+grgov.top CNAME .
 grgov.tor CNAME .
 grigorofarmako.gr CNAME .
 grisrgov.shop CNAME .
@@ -217,9 +219,12 @@ joinclub44.com CNAME .
 joytrekpro.com CNAME .
 kahgov.lol CNAME .
 kerdion-ai.io CNAME .
+kkbgov.top CNAME .
+kkcgov.top CNAME .
 kkfgov.top CNAME .
 kkkgov.top CNAME .
 kkpnaoussas.gr CNAME .
+kkqgov.top CNAME .
 kksgov.top CNAME .
 kkvgov.top CNAME .
 kkxgov.top CNAME .
@@ -246,6 +251,7 @@ mmggov.top CNAME .
 mmgov.top CNAME .
 mobilecryptowallet.net CNAME .
 my.land-cdn.com CNAME .
+myaade-app.web.app CNAME .
 myaade-dilosi.web.app CNAME .
 myaade-eb.web.app CNAME .
 myaade-taxisnet.services CNAME .
@@ -314,6 +320,7 @@ pharmacy-chatzinikolaou.com CNAME .
 pharmacy-sell.top CNAME .
 pharmaoutlet.top CNAME .
 plk-nameless-sun-6791.fly.dev CNAME .
+politeianet-gr.shop CNAME .
 polo-gr.shop CNAME .
 portal.re-dir.online CNAME .
 potgov.lol CNAME .
@@ -386,6 +393,7 @@ unilqo-greece.com CNAME .
 united-bank-online.vercel.app CNAME .
 vekchrysa-cmd.github.io CNAME .
 vibtee.com CNAME .
+vickosale.shop CNAME .
 victorinox-greece.com CNAME .
 viva-enimerosi.com CNAME .
 viva-epanenergosi.com CNAME .
@@ -398,6 +406,8 @@ ww1.gsis.ph CNAME .
 ww1.nfa.ph CNAME .
 www.aade-me.eu.cc CNAME .
 xe.925721.com CNAME .
+xllgov.top CNAME .
+xxbgov.top CNAME .
 xxlgov.top CNAME .
 xxngov.top CNAME .
 xxvgov.top CNAME .
@@ -409,4 +419,5 @@ yoursecure-nbg.gr CNAME .
 ypiresias-pelatis.com CNAME .
 ypiresies-elektronikes.com CNAME .
 yun3.shop CNAME .
+zcgov.top CNAME .
 zymisetoforeseto.com CNAME .
