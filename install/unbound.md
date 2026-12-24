@@ -50,7 +50,8 @@ rpz:
 
 ## Ημερήσια ανανέωση
 
-Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist` και δώστε του `chmod +x`. Αφαιρέστε τη γραμμή IP αν δεν χρησιμοποιείτε τη λίστα IP.
+Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist` και δώστε του `chmod +x`. Αφαιρέστε τη γραμμή IP αν δεν
+χρησιμοποιείτε τη λίστα IP.
 
 ```bash
 #!/usr/bin/env bash

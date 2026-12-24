@@ -55,6 +55,6 @@ body:
   - type: input
     id: version
     attributes:
-      label: Γραμμή έκδοσης από το header / Version line from the file header
-      description: Η γραμμή `Version:` στην αρχή του αρχείου, αν τη βλέπετε. / The `Version:` line near the top of the file, if you can see it.
-      placeholder: "Version: 0.2.0"
+      label: Έκδοση και ημερομηνία από το header / Version and date from the file header
+      description: Οι γραμμές `Version` και `Catalogue updated` στην αρχή του αρχείου, αν τις βλέπετε. / The `Version` and `Catalogue updated` lines near the top of the file, if you can see them.
+      placeholder: "Version: 0.3.0, Catalogue updated: 2026-12-23"

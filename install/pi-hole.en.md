@@ -2,8 +2,8 @@
 
 [Back to the README](../README.en.md) · [Ελληνικά](pi-hole.md)
 
-Pi-hole's resolver (FTL) is built on dnsmasq, so it reads the dnsmasq files. These steps have been tested with
-dnsmasq, not with Pi-hole itself; settings differ between Pi-hole versions.
+Pi-hole's DNS server (FTL) is built on dnsmasq, so it reads the dnsmasq files. Run the commands as root. Loading the
+files has been tested with FTL 6.9, not with a full Pi-hole installation.
 
 ## Install
 
@@ -12,14 +12,14 @@ dnsmasq, not with Pi-hole itself; settings differ between Pi-hole versions.
 pihole-FTL --config misc.etc_dnsmasq_d true
 
 curl -fsSL -o /etc/dnsmasq.d/99-gr-blocklist.conf https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist.conf
-pihole reloaddns
+pihole-FTL dnsmasq-test && systemctl restart pihole-FTL
 ```
 
 Optional [IP list](../README.en.md#ip-addresses):
 
 ```bash
 curl -fsSL -o /etc/dnsmasq.d/99-gr-blocklist-ips.conf https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf
-pihole reloaddns
+pihole-FTL dnsmasq-test && systemctl restart pihole-FTL
 ```
 
 ## Daily updates
@@ -28,7 +28,7 @@ Save as `/usr/local/sbin/update-gr-blocklist` and `chmod +x` it. Remove the IP l
 
 ```bash
 #!/usr/bin/env bash
-# Refresh GR Blocklist from the main branch; reload Pi-hole only if a file changed.
+# Refresh GR Blocklist from the main branch; restart Pi-hole's DNS only if a file changed.
 set -euo pipefail
 base=https://raw.githubusercontent.com/mtheofy/gr-blocklist/main
 changed=0
@@ -47,7 +47,7 @@ fetch dnsmasq/gr-blocklist.conf /etc/dnsmasq.d/99-gr-blocklist.conf
 fetch dnsmasq/gr-blocklist-ips.conf /etc/dnsmasq.d/99-gr-blocklist-ips.conf
 
 if ((changed)); then
-    pihole reloaddns
+    pihole-FTL dnsmasq-test && systemctl restart pihole-FTL
 fi
 ```
 

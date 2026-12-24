@@ -2,8 +2,8 @@
 
 [Πίσω στο README](../README.md) · [English](pi-hole.en.md)
 
-Ο DNS server του Pi-hole (FTL) βασίζεται στο dnsmasq, οπότε διαβάζει τα αρχεία dnsmasq. Τα βήματα έχουν
-δοκιμαστεί με το dnsmasq, όχι με το ίδιο το Pi-hole· οι ρυθμίσεις διαφέρουν ανάμεσα στις εκδόσεις του Pi-hole.
+Ο DNS server του Pi-hole (FTL) βασίζεται στο dnsmasq, οπότε διαβάζει τα αρχεία dnsmasq. Οι εντολές εκτελούνται ως
+root. Η φόρτωση των αρχείων έχει δοκιμαστεί με το FTL 6.9, όχι με πλήρη εγκατάσταση του Pi-hole.
 
 ## Εγκατάσταση
 
@@ -12,23 +12,24 @@
 pihole-FTL --config misc.etc_dnsmasq_d true
 
 curl -fsSL -o /etc/dnsmasq.d/99-gr-blocklist.conf https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist.conf
-pihole reloaddns
+pihole-FTL dnsmasq-test && systemctl restart pihole-FTL
 ```
 
 Προαιρετικά, η [λίστα IP](../README.md#διευθύνσεις-ip):
 
 ```bash
 curl -fsSL -o /etc/dnsmasq.d/99-gr-blocklist-ips.conf https://raw.githubusercontent.com/mtheofy/gr-blocklist/main/dnsmasq/gr-blocklist-ips.conf
-pihole reloaddns
+pihole-FTL dnsmasq-test && systemctl restart pihole-FTL
 ```
 
 ## Ημερήσια ανανέωση
 
-Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist` και δώστε του `chmod +x`. Αφαιρέστε τη γραμμή IP αν δεν χρησιμοποιείτε τη λίστα IP.
+Αποθηκεύστε το ως `/usr/local/sbin/update-gr-blocklist` και δώστε του `chmod +x`. Αφαιρέστε τη γραμμή IP αν δεν
+χρησιμοποιείτε τη λίστα IP.
 
 ```bash
 #!/usr/bin/env bash
-# Refresh GR Blocklist from the main branch; reload Pi-hole only if a file changed.
+# Refresh GR Blocklist from the main branch; restart Pi-hole's DNS only if a file changed.
 set -euo pipefail
 base=https://raw.githubusercontent.com/mtheofy/gr-blocklist/main
 changed=0
@@ -47,7 +48,7 @@ fetch dnsmasq/gr-blocklist.conf /etc/dnsmasq.d/99-gr-blocklist.conf
 fetch dnsmasq/gr-blocklist-ips.conf /etc/dnsmasq.d/99-gr-blocklist-ips.conf
 
 if ((changed)); then
-    pihole reloaddns
+    pihole-FTL dnsmasq-test && systemctl restart pihole-FTL
 fi
 ```
 

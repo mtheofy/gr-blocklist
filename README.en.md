@@ -6,8 +6,10 @@
 [![Latest release](https://img.shields.io/github/v/release/mtheofy/gr-blocklist?display_name=tag)](https://github.com/mtheofy/gr-blocklist/releases/latest)
 [![Last commit](https://img.shields.io/github/last-commit/mtheofy/gr-blocklist)](https://github.com/mtheofy/gr-blocklist/commits/main)
 
-The Hellenic National Cybersecurity Authority's [catalogue of malicious websites](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/) (phishing, scam and malware
-sites aimed at Greek users), in formats that DNS filters and firewalls can load. For defensive use only.
+The Hellenic National Cybersecurity Authority's
+[catalogue of malicious websites](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/)
+(phishing, scam and malware sites aimed at Greek users), in formats that DNS filters and firewalls can load. For
+defensive use only.
 
 - [Source](#source)
 - [Formats](#formats)
@@ -97,7 +99,8 @@ the catalogue.
 
 **Requests to add or remove a domain are not accepted here**, because the list only mirrors the official catalogue.
 If you believe a domain is wrongly listed, or a malicious domain is missing, contact the
-[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). Its changes usually reach this list the same day.
+[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/).
+Its changes usually reach this list the same day.
 
 ## Statistics
 
@@ -139,22 +142,23 @@ Most common top-level domains:
 **My domain or site is blocked. What can I do?**
 Requests to add or remove a domain are not accepted here, because the list only mirrors the official catalogue. If
 you believe a domain is wrongly listed, or a malicious domain is missing, contact the
-[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/). To unblock a site on your own network straight away, add it to your
-filter's allowlist.
+[National Cybersecurity Authority](https://cyber.gov.gr/ethnikos-katalogos-apokleismoy-kakovoylon-istotopon/).
+To unblock a site on your own network straight away, add it to your filter's allowlist.
 
 **Does a listed domain mean its owner committed a crime?**
 No. Listing is a technical security measure, not an accusation.
 
 **Will this break normal websites?**
-It should not: public suffixes and Greek public-sector domains (e.g. gov.gr) are never included. The IP lists can, because of
-shared hosting (see [IP addresses](#ip-addresses)).
+It should not: public suffixes and Greek public-sector domains (e.g. gov.gr) are never included. The IP lists can,
+because of shared hosting (see [IP addresses](#ip-addresses)).
 
 **Why do some listed domains no longer resolve?**
 A name that has not existed in DNS for 14 days in a row is removed, and comes back if it reappears. A name in its
 first 14 days, or one whose lookups fail for other reasons (for example a server failure), stays listed.
 
 **Why is an entry of the catalogue missing from the list?**
-See [`review.txt`](review.txt): it lists every catalogue entry that is not published, with the reason.
+See [`review.txt`](review.txt): it lists, with the reason, the entries that are held for review, declined after
+review or gone from DNS. Malformed entries and the safety exclusions are left out too (see [Source](#source)).
 
 **Which format should I choose?**
 The one your software reads natively (see [Formats](#formats)).
@@ -177,9 +181,9 @@ This repository and the private tooling that builds the lists were developed wit
 (Claude Code, by Anthropic), directed and reviewed by the maintainer. The maintainer has extensive experience in
 network and DNS administration and in traditional Unix/Linux system administration.
 
-- The published lists match the Authority's catalogue, apart from the safety exclusions described under
-  [Source](#source). Every sync compares the lists with the catalogue, and more than 200 automated tests run before
-  anything is published.
+- The published lists match the Authority's catalogue, apart from the exceptions described under [Source](#source).
+  Every sync compares the lists with the catalogue, and the data and files are checked before anything is published.
+  More than 300 automated tests check every change to the tooling.
 - The DNS files have been loaded and tested in BIND, Unbound and dnsmasq.
 - The maintainer uses these lists on his own systems.
 
@@ -193,7 +197,7 @@ problems by [opening an issue](../../issues/new/choose).
 ## Disclaimer
 
 Provided **"as is", without warranty of any kind**. The list can contain mistakes and will never be complete; the
-maintainers are not liable for any damage, loss or blocked service resulting from its use. Test it before relying on
+maintainer is not liable for any damage, loss or blocked service resulting from its use. Test it before relying on
 it, and keep a way to allow legitimate domains. A listing is not a finding of guilt or an accusation against anyone.
 This project is independent and not affiliated with the Hellenic National Cybersecurity Authority or any government
 body.
