@@ -9,5 +9,6 @@
 ## Declined after review: never published / Απορρίφθηκαν μετά από έλεγχο
 eu.cc   # declined 2026-12-14: free-subdomain service: blocking it blocks every customer
 f005.backblazeb2.com   # declined 2026-12-14: shared Backblaze B2 download server
+stem-toys.gr   # declined 2026-12-24: revoked by the Authority
 
 ## Gone from DNS for 14 days or more: left out until they exist again / Ανύπαρκτα στο DNS
