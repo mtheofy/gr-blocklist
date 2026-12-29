@@ -112,12 +112,12 @@ Its changes usually reach this list the same day.
 | Domains in the catalogue (after safety exclusions) | 413 |
 | Held for review | 0 |
 | Declined after review | 3 |
-| Gone from DNS for 14+ days (left out) | 124 |
-| Domains listed | 289 |
-| Root domains (wildcard list) | 289 |
+| Gone from DNS for 14+ days (left out) | 127 |
+| Domains listed | 286 |
+| Root domains (wildcard list) | 286 |
 | IPv4 addresses (IP lists) | 11 |
 | Validity period ended, still in the Authority's table (on 2026-12-23) | 91 |
-| Entries under `.gr` | 12 |
+| Entries under `.gr` | 9 |
 | Distinct top-level domains | 44 |
 
 Most common top-level domains:
@@ -127,9 +127,9 @@ Most common top-level domains:
 | `.com` | 99 |
 | `.top` | 38 |
 | `.app` | 31 |
-| `.shop` | 17 |
+| `.shop` | 16 |
 | `.cc` | 12 |
-| `.gr` | 12 |
+| `.gr` | 9 |
 | `.net` | 9 |
 | `.br` | 7 |
 | `.icu` | 5 |

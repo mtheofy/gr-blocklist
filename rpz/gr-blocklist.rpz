@@ -4,14 +4,14 @@
 ; License: GPL-3.0-only
 ; Version: 0.3.0
 ; Catalogue updated: 2026-12-23
-; Entries: 289
-; Source-fingerprint: 7b4daf74311dd196
+; Entries: 286
+; Source-fingerprint: 68db2ced822b724e
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1798471535 ; serial
+    1798557945 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -151,7 +151,6 @@ gr-nef-nef.shop CNAME .
 gr853728.blogspot.com CNAME .
 greeceonlineshops.com CNAME .
 grgov.top CNAME .
-grigorofarmako.gr CNAME .
 grisrgov.shop CNAME .
 hellenicbrief.digital CNAME .
 heraklionfarmakeio.com CNAME .
@@ -217,6 +216,8 @@ n55jqo6kv6ox4v553opk5w4qye0xulhd.lambda-url.eu-south-1.on.aws CNAME .
 nbggr.com CNAME .
 nef-nef.life CNAME .
 nef-nef.live CNAME .
+nefnef.homes CNAME .
+nefnef.shop CNAME .
 nefnefgr.homes CNAME .
 nefnefhomeware.shop CNAME .
 nefnefsale.shop CNAME .
@@ -229,15 +230,12 @@ nyddyi-kp.myshopify.com CNAME .
 oogov.top CNAME .
 opneswechai.sviluppo.host CNAME .
 optima-php-preview--zekzelt.replit.app CNAME .
-orthopedikosverikokakis.gr CNAME .
 p55abnw2pnsz0bo.icu CNAME .
-paradosifarmakou.gr CNAME .
 pharmacy-chatzinikolaou.com CNAME .
 politeianet-gr.shop CNAME .
 portal.re-dir.online CNAME .
 pqyzy-pliroforia.com CNAME .
 pr81cdpnsw764.s3.eu-south-1.amazonaws.com CNAME .
-praktikeroutlet.shop CNAME .
 praktikersales.shop CNAME .
 publishbychapter.org CNAME .
 qqvgov.top CNAME .
@@ -272,7 +270,6 @@ totoloworld.com CNAME .
 tracker.applooms.com CNAME .
 triuinl.shop CNAME .
 triuor.shop CNAME .
-tsakirism.shop CNAME .
 tsakiriss.shop CNAME .
 tupperwaregreece.com CNAME .
 twerpro.shop CNAME .

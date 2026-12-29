@@ -65,6 +65,7 @@ gr.ofarmakopoiosmogr.com   # gone from DNS since 2026-12-14
 gr.ofarmakopoiosmou-gr.com   # gone from DNS since 2026-12-14
 grgov.lol   # gone from DNS since 2026-12-14
 grgov.tor   # gone from DNS since 2026-12-14
+grigorofarmako.gr   # gone from DNS since 2026-12-15
 grkgov.lol   # gone from DNS since 2026-12-14
 grvgov.lol   # gone from DNS since 2026-12-14
 health.outletsfree.com   # gone from DNS since 2026-12-14
@@ -78,8 +79,6 @@ maltapost-mt.cfd   # gone from DNS since 2026-12-14
 myaade-taxisnet.services   # gone from DNS since 2026-12-14
 mygovenergopio.com   # gone from DNS since 2026-12-14
 mygv6-8-26.com   # gone from DNS since 2026-12-14
-nefnef.homes   # gone from DNS since 2026-12-14
-nefnef.shop   # gone from DNS since 2026-12-14
 nygvve-2026.com   # gone from DNS since 2026-12-14
 ofarma.grsvip.shop   # gone from DNS since 2026-12-14
 ofarmakopoiosmogr.com   # gone from DNS since 2026-12-14
@@ -102,6 +101,8 @@ ofarmakopoiosmougr.com   # gone from DNS since 2026-12-14
 ofarmakopoiosmous.com   # gone from DNS since 2026-12-14
 ofarmakopoiosmousale.com   # gone from DNS since 2026-12-14
 optima.wp1.host   # gone from DNS since 2026-12-14
+orthopedikosverikokakis.gr   # gone from DNS since 2026-12-15
+paradosifarmakou.gr   # gone from DNS since 2026-12-15
 parkpala.com   # gone from DNS since 2026-12-14
 parkpla.com   # gone from DNS since 2026-12-14
 patgov.lol   # gone from DNS since 2026-12-14
@@ -111,6 +112,7 @@ pharmaoutlet.top   # gone from DNS since 2026-12-14
 plk-nameless-sun-6791.fly.dev   # gone from DNS since 2026-12-14
 polo-gr.shop   # gone from DNS since 2026-12-14
 potgov.lol   # gone from DNS since 2026-12-14
+praktikeroutlet.shop   # gone from DNS since 2026-12-15
 qergov.lol   # gone from DNS since 2026-12-14
 quegov.homes   # gone from DNS since 2026-12-14
 ra.soatye.hair   # gone from DNS since 2026-12-14
@@ -130,6 +132,7 @@ toweks.com   # gone from DNS since 2026-12-14
 trustcardcoin.co   # gone from DNS since 2026-12-14
 tsakiris-mallas.club   # gone from DNS since 2026-12-14
 tsakirishoe.shop   # gone from DNS since 2026-12-14
+tsakirism.shop   # gone from DNS since 2026-12-15
 tsakirissmallas.shop   # gone from DNS since 2026-12-14
 vibtee.com   # gone from DNS since 2026-12-14
 webshell.lol   # gone from DNS since 2026-12-14

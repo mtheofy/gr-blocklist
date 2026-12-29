@@ -4,8 +4,8 @@
 # License: GPL-3.0-only
 # Version: 0.3.0
 # Catalogue updated: 2026-12-23
-# Entries: 289
-# Source-fingerprint: 7b4daf74311dd196
+# Entries: 286
+# Source-fingerprint: 68db2ced822b724e
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 #
 11gov.top
@@ -141,7 +141,6 @@ gr-nef-nef.shop
 gr853728.blogspot.com
 greeceonlineshops.com
 grgov.top
-grigorofarmako.gr
 grisrgov.shop
 hellenicbrief.digital
 heraklionfarmakeio.com
@@ -207,6 +206,8 @@ n55jqo6kv6ox4v553opk5w4qye0xulhd.lambda-url.eu-south-1.on.aws
 nbggr.com
 nef-nef.life
 nef-nef.live
+nefnef.homes
+nefnef.shop
 nefnefgr.homes
 nefnefhomeware.shop
 nefnefsale.shop
@@ -219,15 +220,12 @@ nyddyi-kp.myshopify.com
 oogov.top
 opneswechai.sviluppo.host
 optima-php-preview--zekzelt.replit.app
-orthopedikosverikokakis.gr
 p55abnw2pnsz0bo.icu
-paradosifarmakou.gr
 pharmacy-chatzinikolaou.com
 politeianet-gr.shop
 portal.re-dir.online
 pqyzy-pliroforia.com
 pr81cdpnsw764.s3.eu-south-1.amazonaws.com
-praktikeroutlet.shop
 praktikersales.shop
 publishbychapter.org
 qqvgov.top
@@ -262,7 +260,6 @@ totoloworld.com
 tracker.applooms.com
 triuinl.shop
 triuor.shop
-tsakirism.shop
 tsakiriss.shop
 tupperwaregreece.com
 twerpro.shop
