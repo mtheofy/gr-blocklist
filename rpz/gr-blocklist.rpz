@@ -4,14 +4,14 @@
 ; License: GPL-3.0-only
 ; Version: 0.3.0
 ; Catalogue updated: 2026-12-30
-; Entries: 302
-; Source-fingerprint: 466823a47eb77cb2
+; Entries: 313
+; Source-fingerprint: 666a7f5e6eebc66f
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1798637123 ; serial
+    1798638917 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -31,12 +31,14 @@ acserlc.eu.cc CNAME .
 acsersc.eu.cc CNAME .
 admin-support-update-com.weebly.com CNAME .
 admin-update-com.weebly.com CNAME .
+agorapill.com CNAME .
 aiei.eu.cc CNAME .
 alfafarmakeio.com CNAME .
 alpha-enimerosi.com CNAME .
 alpha-gr-update.com CNAME .
 alpha-gr.netlify.app CNAME .
 alphabank-online-banking.vercel.app CNAME .
+alphagr-epalithefsi-eksynchronizo.com CNAME .
 ananeosi26.com CNAME .
 ananeosii.com CNAME .
 andrikofarmakeio.com CNAME .
@@ -83,6 +85,7 @@ ddduuuppp.com CNAME .
 dfc.rs CNAME .
 dfynesgreece.gr CNAME .
 dhlagrs.gu.cc CNAME .
+dikofarmakeio.com CNAME .
 download.lovebayehks.top CNAME .
 dpdpakk.shop CNAME .
 drsergiobarrichello.com.br CNAME .
@@ -119,17 +122,22 @@ en.ypes.net CNAME .
 enimerosi-gr.com CNAME .
 ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws CNAME .
 epikairopoiisigov.com CNAME .
+eu-meds.online CNAME .
 eu-pharm24.com CNAME .
+eu-pharmacy.online CNAME .
 eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws CNAME .
 euro-gr.abrdns.com CNAME .
 eurobanktes.vip CNAME .
 ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
+ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net CNAME .
+exptablets.com CNAME .
 facredial.com CNAME .
 fairwaytosuccess.co.uk CNAME .
 farmakeio-heraklion.com CNAME .
 farmakeio-patras.com CNAME .
 farmakeio-thessaloniki.com CNAME .
 farmakeioena.com CNAME .
+farmakeiogreece.com CNAME .
 farmakeioonline24.com CNAME .
 farmakeiopatras.com CNAME .
 farmakeiothessaloniki.com CNAME .
@@ -247,6 +255,7 @@ p55abnw2pnsz0bo.icu CNAME .
 patrasfarmakeio.com CNAME .
 pharmacy-chatzinikolaou.com CNAME .
 pharmacybonus.gr CNAME .
+pil808.com CNAME .
 politeianet-gr.shop CNAME .
 portal.re-dir.online CNAME .
 pqyzy-pliroforia.com CNAME .
@@ -277,6 +286,7 @@ stanley-greece.com CNAME .
 statist.site CNAME .
 store.ypes.net CNAME .
 teamdocshare.org CNAME .
+tedxuthlarissa.com CNAME .
 ter62lpg08mjc.s3.eu-south-2.amazonaws.com CNAME .
 test.gwpedu.com CNAME .
 therapy-in-greece.com CNAME .
@@ -286,6 +296,7 @@ totoloworld.com CNAME .
 tracker.applooms.com CNAME .
 triuinl.shop CNAME .
 triuor.shop CNAME .
+trustcardcoin.com CNAME .
 tsakiriss.shop CNAME .
 tupperwaregreece.com CNAME .
 twerpro.shop CNAME .

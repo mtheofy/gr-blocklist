@@ -4,14 +4,14 @@
 ; License: GPL-3.0-only
 ; Version: 0.3.0
 ; Catalogue updated: 2026-12-30
-; Entries: 302
-; Source-fingerprint: 466823a47eb77cb2
+; Entries: 312
+; Source-fingerprint: 666a7f5e6eebc66f
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1798637123 ; serial
+    1798638917 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -44,6 +44,8 @@ admin-support-update-com.weebly.com CNAME .
 *.admin-support-update-com.weebly.com CNAME .
 admin-update-com.weebly.com CNAME .
 *.admin-update-com.weebly.com CNAME .
+agorapill.com CNAME .
+*.agorapill.com CNAME .
 aiei.eu.cc CNAME .
 *.aiei.eu.cc CNAME .
 alfafarmakeio.com CNAME .
@@ -56,6 +58,8 @@ alpha-gr.netlify.app CNAME .
 *.alpha-gr.netlify.app CNAME .
 alphabank-online-banking.vercel.app CNAME .
 *.alphabank-online-banking.vercel.app CNAME .
+alphagr-epalithefsi-eksynchronizo.com CNAME .
+*.alphagr-epalithefsi-eksynchronizo.com CNAME .
 ananeosi26.com CNAME .
 *.ananeosi26.com CNAME .
 ananeosii.com CNAME .
@@ -148,6 +152,8 @@ dfynesgreece.gr CNAME .
 *.dfynesgreece.gr CNAME .
 dhlagrs.gu.cc CNAME .
 *.dhlagrs.gu.cc CNAME .
+dikofarmakeio.com CNAME .
+*.dikofarmakeio.com CNAME .
 download.lovebayehks.top CNAME .
 *.download.lovebayehks.top CNAME .
 dpdpakk.shop CNAME .
@@ -220,8 +226,12 @@ ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws CNAME .
 *.ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws CNAME .
 epikairopoiisigov.com CNAME .
 *.epikairopoiisigov.com CNAME .
+eu-meds.online CNAME .
+*.eu-meds.online CNAME .
 eu-pharm24.com CNAME .
 *.eu-pharm24.com CNAME .
+eu-pharmacy.online CNAME .
+*.eu-pharmacy.online CNAME .
 eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws CNAME .
 *.eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws CNAME .
 euro-gr.abrdns.com CNAME .
@@ -230,6 +240,10 @@ eurobanktes.vip CNAME .
 *.eurobanktes.vip CNAME .
 ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
 *.ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
+ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net CNAME .
+*.ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net CNAME .
+exptablets.com CNAME .
+*.exptablets.com CNAME .
 facredial.com CNAME .
 *.facredial.com CNAME .
 fairwaytosuccess.co.uk CNAME .
@@ -242,6 +256,8 @@ farmakeio-thessaloniki.com CNAME .
 *.farmakeio-thessaloniki.com CNAME .
 farmakeioena.com CNAME .
 *.farmakeioena.com CNAME .
+farmakeiogreece.com CNAME .
+*.farmakeiogreece.com CNAME .
 farmakeioonline24.com CNAME .
 *.farmakeioonline24.com CNAME .
 farmakeiopatras.com CNAME .
@@ -404,8 +420,6 @@ myaade-dilosi.web.app CNAME .
 *.myaade-dilosi.web.app CNAME .
 myaade-eb.web.app CNAME .
 *.myaade-eb.web.app CNAME .
-myaade-taxisnet.trustcardcoin.com CNAME .
-*.myaade-taxisnet.trustcardcoin.com CNAME .
 myaade.viewdns.net CNAME .
 *.myaade.viewdns.net CNAME .
 myaadeforma.web.app CNAME .
@@ -476,6 +490,8 @@ pharmacy-chatzinikolaou.com CNAME .
 *.pharmacy-chatzinikolaou.com CNAME .
 pharmacybonus.gr CNAME .
 *.pharmacybonus.gr CNAME .
+pil808.com CNAME .
+*.pil808.com CNAME .
 politeianet-gr.shop CNAME .
 *.politeianet-gr.shop CNAME .
 portal.re-dir.online CNAME .
@@ -536,6 +552,8 @@ store.ypes.net CNAME .
 *.store.ypes.net CNAME .
 teamdocshare.org CNAME .
 *.teamdocshare.org CNAME .
+tedxuthlarissa.com CNAME .
+*.tedxuthlarissa.com CNAME .
 ter62lpg08mjc.s3.eu-south-2.amazonaws.com CNAME .
 *.ter62lpg08mjc.s3.eu-south-2.amazonaws.com CNAME .
 test.gwpedu.com CNAME .
@@ -554,6 +572,8 @@ triuinl.shop CNAME .
 *.triuinl.shop CNAME .
 triuor.shop CNAME .
 *.triuor.shop CNAME .
+trustcardcoin.com CNAME .
+*.trustcardcoin.com CNAME .
 tsakiriss.shop CNAME .
 *.tsakiriss.shop CNAME .
 tupperwaregreece.com CNAME .

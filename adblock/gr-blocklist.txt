@@ -5,8 +5,8 @@
 ! License: GPL-3.0-only
 ! Version: 0.3.0
 ! Catalogue updated: 2026-12-30
-! Entries: 302
-! Source-fingerprint: 466823a47eb77cb2
+! Entries: 313
+! Source-fingerprint: 666a7f5e6eebc66f
 ! Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ! Expires: 1 day
 !
@@ -23,12 +23,14 @@
 ||acsersc.eu.cc^
 ||admin-support-update-com.weebly.com^
 ||admin-update-com.weebly.com^
+||agorapill.com^
 ||aiei.eu.cc^
 ||alfafarmakeio.com^
 ||alpha-enimerosi.com^
 ||alpha-gr-update.com^
 ||alpha-gr.netlify.app^
 ||alphabank-online-banking.vercel.app^
+||alphagr-epalithefsi-eksynchronizo.com^
 ||ananeosi26.com^
 ||ananeosii.com^
 ||andrikofarmakeio.com^
@@ -75,6 +77,7 @@
 ||dfc.rs^
 ||dfynesgreece.gr^
 ||dhlagrs.gu.cc^
+||dikofarmakeio.com^
 ||download.lovebayehks.top^
 ||dpdpakk.shop^
 ||drsergiobarrichello.com.br^
@@ -111,17 +114,22 @@
 ||enimerosi-gr.com^
 ||ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws^
 ||epikairopoiisigov.com^
+||eu-meds.online^
 ||eu-pharm24.com^
+||eu-pharmacy.online^
 ||eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws^
 ||euro-gr.abrdns.com^
 ||eurobanktes.vip^
 ||ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net^
+||ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net^
+||exptablets.com^
 ||facredial.com^
 ||fairwaytosuccess.co.uk^
 ||farmakeio-heraklion.com^
 ||farmakeio-patras.com^
 ||farmakeio-thessaloniki.com^
 ||farmakeioena.com^
+||farmakeiogreece.com^
 ||farmakeioonline24.com^
 ||farmakeiopatras.com^
 ||farmakeiothessaloniki.com^
@@ -239,6 +247,7 @@
 ||patrasfarmakeio.com^
 ||pharmacy-chatzinikolaou.com^
 ||pharmacybonus.gr^
+||pil808.com^
 ||politeianet-gr.shop^
 ||portal.re-dir.online^
 ||pqyzy-pliroforia.com^
@@ -269,6 +278,7 @@
 ||statist.site^
 ||store.ypes.net^
 ||teamdocshare.org^
+||tedxuthlarissa.com^
 ||ter62lpg08mjc.s3.eu-south-2.amazonaws.com^
 ||test.gwpedu.com^
 ||therapy-in-greece.com^
@@ -278,6 +288,7 @@
 ||tracker.applooms.com^
 ||triuinl.shop^
 ||triuor.shop^
+||trustcardcoin.com^
 ||tsakiriss.shop^
 ||tupperwaregreece.com^
 ||twerpro.shop^

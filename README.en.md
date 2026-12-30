@@ -109,14 +109,14 @@ Its changes usually reach this list the same day.
 | Metric | Value |
 | --- | ---: |
 | Release version | 0.3.0 |
-| Domains in the catalogue (after safety exclusions) | 429 |
+| Domains in the catalogue (after safety exclusions) | 440 |
 | Held for review | 0 |
 | Declined after review | 3 |
 | Gone from DNS for 14+ days (left out) | 127 |
-| Domains listed | 302 |
-| Root domains (wildcard list) | 302 |
+| Domains listed | 313 |
+| Root domains (wildcard list) | 312 |
 | IPv4 addresses (IP lists) | 11 |
-| Validity period ended, still in the Authority's table (on 2026-12-29) | 107 |
+| Validity period ended, still in the Authority's table (on 2026-12-29) | 73 |
 | Entries under `.gr` | 12 |
 | Distinct top-level domains | 44 |
 
@@ -124,13 +124,13 @@ Most common top-level domains:
 
 | TLD | Entries |
 | --- | ---: |
-| `.com` | 105 |
+| `.com` | 113 |
 | `.top` | 38 |
 | `.app` | 31 |
 | `.shop` | 16 |
 | `.cc` | 12 |
 | `.gr` | 12 |
-| `.net` | 9 |
+| `.net` | 10 |
 | `.br` | 7 |
 | `.in` | 6 |
 | `.icu` | 5 |
