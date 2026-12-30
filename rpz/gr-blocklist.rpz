@@ -3,15 +3,15 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.3.0
-; Catalogue updated: 2026-12-23
-; Entries: 286
-; Source-fingerprint: 68db2ced822b724e
+; Catalogue updated: 2026-12-30
+; Entries: 302
+; Source-fingerprint: 466823a47eb77cb2
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1798557945 ; serial
+    1798637123 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -43,6 +43,7 @@ andrikofarmakeio.com CNAME .
 aoevzst.click CNAME .
 appfkaforma.web.app CNAME .
 appkefla.web.app CNAME .
+asfalesfarmako.gr CNAME .
 asstace.com.br CNAME .
 astynomai.com CNAME .
 astynomiae.com CNAME .
@@ -69,8 +70,12 @@ client.fxproeugroup.com CNAME .
 cointrackerreport.com CNAME .
 concursoibge.click CNAME .
 cosmassportsaleshop.com CNAME .
+covid-free-gr-wallet.apk.cafe CNAME .
+covid-free-gr-wallet.apk.watch CNAME .
 covid-free-gr-wallet.apkcafe.in CNAME .
+covid-free-gr.apk.cafe CNAME .
 covid-free-gr.apk.gold CNAME .
+covid-free-gr.apk.watch CNAME .
 covid-free-gr.apkcafe.in CNAME .
 cyprusinformasions.com CNAME .
 dcshoes-greece.com CNAME .
@@ -107,27 +112,32 @@ elaszgr.com CNAME .
 electrolytesgreece.com CNAME .
 elgov.top CNAME .
 ellada-farmakeio.com CNAME .
+elladafarmakeio.com CNAME .
 ellinikoschronos.com CNAME .
 elsagr.com CNAME .
 en.ypes.net CNAME .
 enimerosi-gr.com CNAME .
 ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws CNAME .
 epikairopoiisigov.com CNAME .
+eu-pharm24.com CNAME .
 eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws CNAME .
 euro-gr.abrdns.com CNAME .
 eurobanktes.vip CNAME .
 ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
 facredial.com CNAME .
 fairwaytosuccess.co.uk CNAME .
+farmakeio-heraklion.com CNAME .
 farmakeio-patras.com CNAME .
 farmakeio-thessaloniki.com CNAME .
 farmakeioena.com CNAME .
 farmakeioonline24.com CNAME .
+farmakeiopatras.com CNAME .
 farmakeiothessaloniki.com CNAME .
 flixvoitha-logariasmos.com CNAME .
 formaappfka.web.app CNAME .
 formaefk.web.app CNAME .
 formakfka.web.app CNAME .
+gov-cy.online CNAME .
 gov-gr.apk.cafe CNAME .
 gov-gr.apk.watch CNAME .
 gov-gr.apkcafe.in CNAME .
@@ -164,6 +174,7 @@ je4ft3gn8vxudum.icu CNAME .
 jhfeletronica.com.br CNAME .
 joinclub44.com CNAME .
 joytrekpro.com CNAME .
+katalagosfarmakeio.gr CNAME .
 kerdion-ai.io CNAME .
 kkbgov.top CNAME .
 kkcgov.top CNAME .
@@ -208,8 +219,10 @@ myalpha-online-secure-fsckesxo5-bb-af1a.vercel.app CNAME .
 myalpha-online-secure.vercel.app CNAME .
 mycoast1.apk.cafe CNAME .
 mycoast1.apk.watch CNAME .
+mycoast1.apkcafe.in CNAME .
 mycoast1.apkgold.in CNAME .
 mygv6826.com CNAME .
+myhealth1.apk.watch CNAME .
 myhealth1.apkcafe.in CNAME .
 mynewalpa.photo-frame.com CNAME .
 n55jqo6kv6ox4v553opk5w4qye0xulhd.lambda-url.eu-south-1.on.aws CNAME .
@@ -231,7 +244,9 @@ oogov.top CNAME .
 opneswechai.sviluppo.host CNAME .
 optima-php-preview--zekzelt.replit.app CNAME .
 p55abnw2pnsz0bo.icu CNAME .
+patrasfarmakeio.com CNAME .
 pharmacy-chatzinikolaou.com CNAME .
+pharmacybonus.gr CNAME .
 politeianet-gr.shop CNAME .
 portal.re-dir.online CNAME .
 pqyzy-pliroforia.com CNAME .
@@ -239,6 +254,7 @@ pr81cdpnsw764.s3.eu-south-1.amazonaws.com CNAME .
 praktikersales.shop CNAME .
 publishbychapter.org CNAME .
 qqvgov.top CNAME .
+rabelpharmacy.com CNAME .
 realgroup.pw CNAME .
 recephdetailsguest-prestayconfirmation.com CNAME .
 repolika-public-html-opmitagronline.replit.app CNAME .

@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/mtheofy/gr-blocklist
 ! License: GPL-3.0-only
 ! Version: 0.3.0
-! Catalogue updated: 2026-12-23
-! Entries: 286
-! Source-fingerprint: 68db2ced822b724e
+! Catalogue updated: 2026-12-30
+! Entries: 302
+! Source-fingerprint: 466823a47eb77cb2
 ! Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ! Expires: 1 day
 !
@@ -35,6 +35,7 @@
 ||aoevzst.click^
 ||appfkaforma.web.app^
 ||appkefla.web.app^
+||asfalesfarmako.gr^
 ||asstace.com.br^
 ||astynomai.com^
 ||astynomiae.com^
@@ -61,8 +62,12 @@
 ||cointrackerreport.com^
 ||concursoibge.click^
 ||cosmassportsaleshop.com^
+||covid-free-gr-wallet.apk.cafe^
+||covid-free-gr-wallet.apk.watch^
 ||covid-free-gr-wallet.apkcafe.in^
+||covid-free-gr.apk.cafe^
 ||covid-free-gr.apk.gold^
+||covid-free-gr.apk.watch^
 ||covid-free-gr.apkcafe.in^
 ||cyprusinformasions.com^
 ||dcshoes-greece.com^
@@ -99,27 +104,32 @@
 ||electrolytesgreece.com^
 ||elgov.top^
 ||ellada-farmakeio.com^
+||elladafarmakeio.com^
 ||ellinikoschronos.com^
 ||elsagr.com^
 ||en.ypes.net^
 ||enimerosi-gr.com^
 ||ep6r42ljicislunkffewtfphaq0getql.lambda-url.eu-south-1.on.aws^
 ||epikairopoiisigov.com^
+||eu-pharm24.com^
 ||eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws^
 ||euro-gr.abrdns.com^
 ||eurobanktes.vip^
 ||ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net^
 ||facredial.com^
 ||fairwaytosuccess.co.uk^
+||farmakeio-heraklion.com^
 ||farmakeio-patras.com^
 ||farmakeio-thessaloniki.com^
 ||farmakeioena.com^
 ||farmakeioonline24.com^
+||farmakeiopatras.com^
 ||farmakeiothessaloniki.com^
 ||flixvoitha-logariasmos.com^
 ||formaappfka.web.app^
 ||formaefk.web.app^
 ||formakfka.web.app^
+||gov-cy.online^
 ||gov-gr.apk.cafe^
 ||gov-gr.apk.watch^
 ||gov-gr.apkcafe.in^
@@ -156,6 +166,7 @@
 ||jhfeletronica.com.br^
 ||joinclub44.com^
 ||joytrekpro.com^
+||katalagosfarmakeio.gr^
 ||kerdion-ai.io^
 ||kkbgov.top^
 ||kkcgov.top^
@@ -200,8 +211,10 @@
 ||myalpha-online-secure.vercel.app^
 ||mycoast1.apk.cafe^
 ||mycoast1.apk.watch^
+||mycoast1.apkcafe.in^
 ||mycoast1.apkgold.in^
 ||mygv6826.com^
+||myhealth1.apk.watch^
 ||myhealth1.apkcafe.in^
 ||mynewalpa.photo-frame.com^
 ||n55jqo6kv6ox4v553opk5w4qye0xulhd.lambda-url.eu-south-1.on.aws^
@@ -223,7 +236,9 @@
 ||opneswechai.sviluppo.host^
 ||optima-php-preview--zekzelt.replit.app^
 ||p55abnw2pnsz0bo.icu^
+||patrasfarmakeio.com^
 ||pharmacy-chatzinikolaou.com^
+||pharmacybonus.gr^
 ||politeianet-gr.shop^
 ||portal.re-dir.online^
 ||pqyzy-pliroforia.com^
@@ -231,6 +246,7 @@
 ||praktikersales.shop^
 ||publishbychapter.org^
 ||qqvgov.top^
+||rabelpharmacy.com^
 ||realgroup.pw^
 ||recephdetailsguest-prestayconfirmation.com^
 ||repolika-public-html-opmitagronline.replit.app^
