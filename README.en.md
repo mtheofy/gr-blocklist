@@ -108,7 +108,7 @@ Its changes usually reach this list the same day.
 
 | Metric | Value |
 | --- | ---: |
-| Release version | 0.3.0 |
+| Release version | 0.4.0 |
 | Domains in the catalogue (after safety exclusions) | 439 |
 | Held for review | 0 |
 | Declined after review | 3 |
