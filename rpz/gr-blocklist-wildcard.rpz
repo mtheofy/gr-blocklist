@@ -3,15 +3,15 @@
 ; Homepage: https://github.com/mtheofy/gr-blocklist
 ; License: GPL-3.0-only
 ; Version: 0.3.0
-; Catalogue updated: 2026-12-30
-; Entries: 312
-; Source-fingerprint: 666a7f5e6eebc66f
+; Catalogue updated: 2026-12-31
+; Entries: 311
+; Source-fingerprint: da47e16f2f78aa25
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1798638917 ; serial
+    1798723551 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -240,8 +240,6 @@ eurobanktes.vip CNAME .
 *.eurobanktes.vip CNAME .
 ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
 *.ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net CNAME .
-ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net CNAME .
-*.ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net CNAME .
 exptablets.com CNAME .
 *.exptablets.com CNAME .
 facredial.com CNAME .

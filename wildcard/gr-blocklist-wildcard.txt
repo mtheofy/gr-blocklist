@@ -3,11 +3,11 @@
 # Homepage: https://github.com/mtheofy/gr-blocklist
 # License: GPL-3.0-only
 # Version: 0.3.0
-# Catalogue updated: 2026-12-30
-# Entries: 312
-# Source-fingerprint: 666a7f5e6eebc66f
+# Catalogue updated: 2026-12-31
+# Entries: 311
+# Source-fingerprint: da47e16f2f78aa25
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
-# Collapsed from 313 master entries: a subdomain is dropped when its parent is listed.
+# Collapsed from 312 master entries: a subdomain is dropped when its parent is listed.
 #
 11gov.top
 1y69gy2mdzaltz1.icu
@@ -120,7 +120,6 @@ eue7mjt7uadjf3ay7d5i6uogyq0wxbqs.lambda-url.eu-south-2.on.aws
 euro-gr.abrdns.com
 eurobanktes.vip
 ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net
-ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net
 exptablets.com
 facredial.com
 fairwaytosuccess.co.uk

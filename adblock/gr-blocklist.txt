@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/mtheofy/gr-blocklist
 ! License: GPL-3.0-only
 ! Version: 0.3.0
-! Catalogue updated: 2026-12-30
-! Entries: 313
-! Source-fingerprint: 666a7f5e6eebc66f
+! Catalogue updated: 2026-12-31
+! Entries: 312
+! Source-fingerprint: da47e16f2f78aa25
 ! Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ! Expires: 1 day
 !
@@ -121,7 +121,6 @@
 ||euro-gr.abrdns.com^
 ||eurobanktes.vip^
 ||ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.b-cdn.net^
-||ewlifewilufhieufhiweuhfiuwhfiuwhiuwehfiulwehfqiuehqeliwufhlq.bcdn.net^
 ||exptablets.com^
 ||facredial.com^
 ||fairwaytosuccess.co.uk^
