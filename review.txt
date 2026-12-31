@@ -133,6 +133,7 @@ trustcardcoin.co   # gone from DNS since 2026-12-14
 tsakiris-mallas.club   # gone from DNS since 2026-12-14
 tsakirishoe.shop   # gone from DNS since 2026-12-14
 tsakirism.shop   # gone from DNS since 2026-12-15
+tsakiriss.shop   # gone from DNS since 2026-12-17
 tsakirissmallas.shop   # gone from DNS since 2026-12-14
 vibtee.com   # gone from DNS since 2026-12-14
 webshell.lol   # gone from DNS since 2026-12-14

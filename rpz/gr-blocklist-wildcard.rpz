@@ -4,14 +4,14 @@
 ; License: GPL-3.0-only
 ; Version: 0.3.0
 ; Catalogue updated: 2026-12-31
-; Entries: 311
-; Source-fingerprint: da47e16f2f78aa25
+; Entries: 310
+; Source-fingerprint: 50120a9b8a59f278
 ; Listing an entry is not an accusation of criminal behaviour. Defensive use only.
 ; Action: every listed name is answered with NXDOMAIN (CNAME .).
 ;
 $TTL 60
 @ IN SOA localhost. root.localhost. (
-    1798723551 ; serial
+    1798730776 ; serial
     3600 ; refresh
     600 ; retry
     86400 ; expire
@@ -572,8 +572,6 @@ triuor.shop CNAME .
 *.triuor.shop CNAME .
 trustcardcoin.com CNAME .
 *.trustcardcoin.com CNAME .
-tsakiriss.shop CNAME .
-*.tsakiriss.shop CNAME .
 tupperwaregreece.com CNAME .
 *.tupperwaregreece.com CNAME .
 twerpro.shop CNAME .

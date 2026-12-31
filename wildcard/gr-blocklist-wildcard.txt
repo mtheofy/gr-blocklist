@@ -4,10 +4,10 @@
 # License: GPL-3.0-only
 # Version: 0.3.0
 # Catalogue updated: 2026-12-31
-# Entries: 311
-# Source-fingerprint: da47e16f2f78aa25
+# Entries: 310
+# Source-fingerprint: 50120a9b8a59f278
 # Listing an entry is not an accusation of criminal behaviour. Defensive use only.
-# Collapsed from 312 master entries: a subdomain is dropped when its parent is listed.
+# Collapsed from 311 master entries: a subdomain is dropped when its parent is listed.
 #
 11gov.top
 1y69gy2mdzaltz1.icu
@@ -286,7 +286,6 @@ tracker.applooms.com
 triuinl.shop
 triuor.shop
 trustcardcoin.com
-tsakiriss.shop
 tupperwaregreece.com
 twerpro.shop
 twgov.top
